@@ -1,0 +1,470 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="icon" type="image/x-icon" href="assets/images/favicon.ico" />
+  <link rel="icon" type="image/png" sizes="32x32" href="assets/images/favicon-32.png" />
+  <link rel="icon" type="image/png" sizes="16x16" href="assets/images/favicon-16.png" />
+  <link rel="apple-touch-icon" sizes="180x180" href="assets/images/apple-touch-icon.png" />
+  <meta name="description" content="Sabhriti's software development service — DDD, TDD, CI/CD from day one. Custom software that maps to your domain and survives production." />
+  <title>Software Development — Sabhriti</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,300;0,400;0,500;0,600;0,700;1,300;1,400&family=Outfit:wght@400;600;700&display=swap" rel="stylesheet" />
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" />
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet" />
+
+  <link rel="stylesheet" href="assets/css/theme.css" />
+</head>
+<body>
+
+<!-- ══ NAVBAR (light) ══ -->
+<nav id="mainNav" class="navbar navbar-expand-lg fixed-top">
+  <div class="container-xl px-3 px-lg-4">
+
+    <a class="navbar-brand d-flex align-items-center gap-2 text-decoration-none" href="index.html">
+      <img src="assets/images/logo.png" width="37" height="40" alt="Sabhriti logo" />
+      <span class="fw-bold brand-name-sm text-sabh-body">Sabhriti</span>
+    </a>
+
+    <button class="navbar-toggler border-0" type="button"
+            data-bs-toggle="collapse" data-bs-target="#navMenu">
+      <span class="navbar-toggler-icon toggler-invert"></span>
+    </button>
+
+    <div class="collapse navbar-collapse" id="navMenu">
+      <ul class="navbar-nav mx-auto gap-lg-2 pt-3 pt-lg-0">
+        <li class="nav-item"><a class="nav-link px-3 fw-normal" href="index.html">Home</a></li>
+        <li class="nav-item dropdown">
+          <a class="nav-link dropdown-toggle active px-3 fw-normal" href="#"
+             data-bs-toggle="dropdown">Services</a>
+          <ul class="dropdown-menu border-0 shadow-sm dropdown-menu-200">
+            <li><a class="dropdown-item py-2" href="services-devops.html">Software Development</a></li>
+            <li><a class="dropdown-item py-2" href="#">DevOps</a></li>
+            <li><a class="dropdown-item py-2" href="#">IT Security</a></li>
+            <li><a class="dropdown-item py-2" href="#">Infrastructure</a></li>
+          </ul>
+        </li>
+        <li class="nav-item"><a class="nav-link px-3 fw-normal" href="about.html">About Us</a></li>
+        <li class="nav-item"><a class="nav-link px-3 fw-normal" href="impressum.html">Impressum</a></li>
+        <li class="nav-item"><a class="nav-link px-3 fw-normal" href="blog.html">Blogs</a></li>
+      </ul>
+      <a href="contact.html" class="btn btn-accent mb-3 mb-lg-0">Contact Us</a>
+    </div>
+  </div>
+</nav>
+
+
+<main>
+
+<!-- ══ HERO ══ -->
+<section class="svc-hero-section">
+  <div class="container-xl px-3 px-lg-4">
+    <div class="row align-items-center g-4 g-lg-5">
+
+      <div class="col-lg-6 order-2 order-lg-1">
+        <h1 class="fw-semibold lh-sm mb-5 svc-hero-title svc-hero-h1">
+          Turning Concepts Into<br>Reality with Expert<br>
+          <span class="text-sabh-accent">Software Development</span>
+        </h1>
+        <a href="#contact" class="btn btn-accent px-5">Let's Talk</a>
+      </div>
+
+      <div class="col-lg-6 order-1 order-lg-2 text-center">
+        <div class="svc-hero-img-wrap">
+          <img src="assets/images/svc-software-dev.png"
+               class="img-fluid w-100 svc-hero-img-contain" alt="Software development" />
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+
+<!-- ══ CONTENT ROW — text + images ══ -->
+<section class="section-pad">
+  <div class="container-xl px-3 px-lg-4">
+    <div class="row align-items-center g-4 g-lg-5">
+
+      <div class="col-lg-6">
+        <h2 class="fw-bold mb-4 lh-sm heading-md text-sabh-body">
+          Streamlined Development with Continuous Cloud Delivery
+        </h2>
+        <p class="mb-5 lh-lg text-gray-body">
+          We start with workshops to develop Ubiquitous Language to explain business requirements.
+          The development will follow by implementing the semantics of this language backed with
+          automated tests and Continuous Integration. Continuous delivery with cloud infrastructures
+          answers every problem that appears thereafter. These deliveries are then constantly monitored with monitoring platforms.
+        </p>
+        <a href="#contact" class="btn btn-accent">Explore more</a>
+      </div>
+
+      <div class="col-lg-6 text-center">
+        <img src="assets/images/secondary-image.png"
+             class="img-fluid svc-secondary-img"
+             alt="Team collaboration and development" />
+      </div>
+
+    </div>
+  </div>
+</section>
+
+
+<!-- ══ 4 FEATURE CARDS ══ -->
+<section class="section-pad svc-feature-section">
+  <div class="container-xl px-3 px-lg-4">
+    <div class="row row-cols-1 row-cols-sm-2 row-cols-xl-4 g-4">
+
+      <div class="col">
+        <div class="card h-100 border-0 shadow-sm feature-card p-4">
+          <i class="bi bi-layers mb-3 text-feature-icon text-sabh-accent"></i>
+          <h5 class="fw-bold mb-2 fs-6">Design</h5>
+          <p class="mb-0 text-card-body lh-base text-gray-body lh-body-lg">
+            Strategic Event Storming through Tactical Design.
+            Grounded in <a href="#" class="text-decoration-none fw-medium text-sabh-accent">Domain Driven Design</a> principles.
+          </p>
+        </div>
+      </div>
+
+      <div class="col">
+        <div class="card h-100 border-0 shadow-sm feature-card p-4">
+          <i class="bi bi-code-slash mb-3 text-feature-icon text-sabh-accent"></i>
+          <h5 class="fw-bold mb-2 fs-6">Development</h5>
+          <p class="mb-0 text-card-body lh-base text-gray-body lh-body-lg">
+            <a href="#" class="text-decoration-none fw-medium text-sabh-accent">Lean software principles</a> keep
+            every line of code directly tied to a business requirement.
+          </p>
+        </div>
+      </div>
+
+      <div class="col">
+        <div class="card h-100 border-0 shadow-sm feature-card p-4">
+          <i class="bi bi-cloud-arrow-up mb-3 text-feature-icon text-sabh-accent"></i>
+          <h5 class="fw-bold mb-2 fs-6">Deliver</h5>
+          <p class="mb-0 text-card-body lh-base text-gray-body lh-body-lg">
+            <a href="#" class="text-decoration-none fw-medium text-sabh-accent">Cloud-native infrastructure</a> means
+            solutions scale to demand and stay close to your customers.
+          </p>
+        </div>
+      </div>
+
+      <div class="col">
+        <div class="card h-100 border-0 shadow-sm feature-card p-4">
+          <i class="bi bi-graph-up-arrow mb-3 text-feature-icon text-sabh-accent"></i>
+          <h5 class="fw-bold mb-2 fs-6">Monitor</h5>
+          <p class="mb-0 text-card-body lh-base text-gray-body lh-body-lg">
+            Real-time metrics, logs, and traces feed a
+            <a href="#" class="text-decoration-none fw-medium text-sabh-accent">data-driven approach</a> to SLA adherence.
+          </p>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+
+<!-- ══ INNOVATIVE SOLUTIONS ══ -->
+<section class="section-pad">
+  <div class="container-xl px-3 px-lg-4">
+
+    <div class="text-center mb-5">
+      <h2 class="fw-bold mb-3 heading-md">
+        Delivering Innovative Software Solutions
+      </h2>
+      <p class="mx-auto mw-prose-2xl lh-base text-gray-body lh-body-xl">
+        Our software development services have enabled businesses to streamline processes, enhance performance,
+        and achieve digital transformation with customized, cutting-edge solutions.
+      </p>
+    </div>
+
+    <div class="row g-4">
+
+      <div class="col-md-6">
+        <img src="assets/images/svc-ecommerce.png"
+             class="svc-img mb-3" alt="E-Commerce Platform" />
+        <div class="px-2">
+          <div class="svc-card-header">
+            <h4 class="fw-semibold svc-project-h4">Smart E-Commerce Platform</h4>
+            <span class="svc-tag ms-auto">E-Commerce</span>
+          </div>
+          <p class="mb-0 text-sm lh-base text-gray-body lh-body">
+            Boost your online sales with a seamless, user-friendly e-commerce site designed for growth and efficiency.
+          </p>
+        </div>
+      </div>
+
+      <div class="col-md-6">
+        <img src="assets/images/svc-project-mgmt.png"
+             class="svc-img mb-3" alt="Project Management Tool" />
+        <div class="px-2">
+          <div class="svc-card-header">
+            <h4 class="fw-semibold svc-project-h4">Agile Project Management Tool</h4>
+            <span class="svc-tag ms-auto">CRM System</span>
+          </div>
+          <p class="mb-0 text-sm lh-base text-gray-body lh-body">
+            Streamline project tracking and enhance team collaboration with our intuitive management software.
+          </p>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+
+<!-- ══ DARK PANEL ══ -->
+<section class="dark-panel py-5 my-3">
+  <div class="container-xl px-3 px-lg-4">
+    <div class="row align-items-center g-4 g-lg-5 py-3 py-lg-4">
+
+      <div class="col-lg-5 col-xl-5 text-white text-lg-end">
+        <h3 class="fw-medium lh-sm heading-xs">
+          Cutting-Edge Software Development Solutions
+        </h3>
+      </div>
+
+      <div class="d-none d-lg-block col-auto px-0 dark-panel-divider"></div>
+
+      <div class="col-lg-5 col-xl-5">
+        <p class="mb-4 lh-lg text-white text-sm opacity-80">
+          Transform ideas into scalable solutions with our innovative software development and agile methods
+          for rapid, high-quality results.
+        </p>
+        <a href="#contact" class="btn btn-outline-accent">Let's Talk</a>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+
+<!-- ══ TECH LOGOS ══ -->
+<section class="section-pad">
+  <div class="container-xl px-3 px-lg-4">
+    <h2 class="fw-bold mb-2 heading-md">Software Development</h2>
+    <p class="mb-5 mw-prose-xl lh-base text-gray-body lh-body-lg">
+      We tailor our solutions to your unique needs, providing skilled professionals to swiftly address challenges and achieve your goals.
+    </p>
+    <div class="row g-4 align-items-center">
+      <div class="col-4 col-md-2 text-center"><img src="assets/images/tech-logo-1.png" class="tech-logo img-fluid" alt="Tech 1" /></div>
+      <div class="col-4 col-md-2 text-center"><img src="assets/images/tech-logo-2.png" class="tech-logo img-fluid" alt="Tech 2" /></div>
+      <div class="col-4 col-md-2 text-center"><img src="assets/images/tech-logo-3.png" class="tech-logo img-fluid" alt="Tech 3" /></div>
+      <div class="col-4 col-md-2 text-center"><img src="assets/images/tech-logo-4.png" class="tech-logo img-fluid" alt="Tech 4" /></div>
+      <div class="col-4 col-md-2 text-center"><img src="assets/images/tech-logo-5.png" class="tech-logo img-fluid" alt="Tech 5" /></div>
+      <div class="col-4 col-md-2 text-center"><img src="assets/images/tech-logo-6.png" class="tech-logo img-fluid" alt="Tech 6" /></div>
+    </div>
+  </div>
+</section>
+
+
+<!-- ══ CONTACT FORM ══ -->
+<section id="contact" class="section-pad bg-white">
+  <div class="container-xl px-3 px-lg-4">
+    <div class="row align-items-start g-4 g-lg-5">
+
+      <!-- Form -->
+      <div class="col-lg-6">
+        <h2 class="fw-bold mb-2 heading-md">
+          Let's Build Something Great Together
+        </h2>
+        <p class="mb-5 text-sm lh-base text-gray-body lh-body-lg">
+          Ready to grow your online business? Transform manual workflows into efficient, automated processes
+          with Sabhriti's digitalization expertise. Start building your automated future today.
+        </p>
+
+        <form>
+          <!-- Name row -->
+          <div class="mb-3">
+            <label class="form-label-sabh">Your Name <span class="required-note">(required)</span></label>
+            <div class="row g-2">
+              <div class="col-6">
+                <label class="form-label-small">First Name</label>
+                <input type="text" class="form-control form-control-sabh" />
+              </div>
+              <div class="col-6">
+                <label class="form-label-small">Last Name</label>
+                <input type="text" class="form-control form-control-sabh" />
+              </div>
+            </div>
+          </div>
+
+          <!-- Email -->
+          <div class="mb-3">
+            <label class="form-label-sabh">Email <span class="required-note">(required)</span></label>
+            <input type="email" class="form-control form-control-sabh" />
+          </div>
+
+          <!-- Company -->
+          <div class="mb-3">
+            <label class="form-label-sabh">Your Company Name</label>
+            <input type="text" class="form-control form-control-sabh" />
+          </div>
+
+          <!-- Phone -->
+          <div class="mb-3">
+            <label class="form-label-sabh">Phone</label>
+            <div class="row g-2">
+              <div class="col-5">
+                <label class="form-label-small">Country</label>
+                <select class="form-select form-control-sabh select-sabh">
+                  <option>Nepal</option>
+                  <option>Germany</option>
+                  <option>USA</option>
+                </select>
+              </div>
+              <div class="col-7">
+                <label class="form-label-small">Number</label>
+                <input type="tel" class="form-control form-control-sabh" placeholder="+977" />
+              </div>
+            </div>
+          </div>
+
+          <!-- Subject -->
+          <div class="mb-3">
+            <label class="form-label-sabh">Subject</label>
+            <input type="text" class="form-control form-control-sabh" />
+          </div>
+
+          <!-- Project details -->
+          <div class="mb-4">
+            <label class="form-label-sabh">Project details</label>
+            <textarea class="form-control form-control-sabh"></textarea>
+          </div>
+
+          <button type="submit" class="btn btn-accent px-5">Let's Talk</button>
+        </form>
+      </div>
+
+      <!-- Image -->
+      <div class="col-lg-6 d-none d-lg-block">
+        <img src="assets/images/contact-hero.png"
+             class="w-100 contact-img" alt="Contact" />
+      </div>
+
+    </div>
+  </div>
+</section>
+
+
+
+</main>
+
+
+<!-- ══ FOOTER BOTTOM ══ -->
+<footer class="footer-bottom text-white">
+
+  <!-- Newsletter -->
+  <div class="border-bottom py-5 footer-border">
+    <div class="container-xl px-3 px-lg-4">
+      <div class="row align-items-center g-4">
+        <div class="col-lg-5">
+          <h3 class="fw-bold mb-1 text-newsletter-heading">Stay in the loop</h3>
+          <p class="mb-0 text-footer-dim text-newsletter">
+            Practical insights on automation, DevOps, and software delivery — no fluff.
+          </p>
+        </div>
+        <div class="col-lg-7">
+          <div class="d-flex flex-wrap gap-3">
+            <input type="email" class="form-control input-newsletter input-newsletter-reset rounded-2 flex-grow-1 mw-newsletter"
+                   placeholder="your@email.com" />
+            <button class="btn btn-accent rounded-2 px-4 py-2">Subscribe</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Links -->
+  <div class="border-bottom py-5 footer-border">
+    <div class="container-xl px-3 px-lg-4">
+      <div class="row g-4">
+
+        <div class="col-6 col-md-3">
+          <p class="footer-link-label">Navigation</p>
+          <ul class="list-unstyled mb-0">
+            <li class="mb-2"><a href="index.html" class="text-white-50 text-decoration-none text-footer-link">Home</a></li>
+            <li class="mb-2"><a href="#" class="text-white-50 text-decoration-none text-footer-link">Services</a></li>
+            <li class="mb-2"><a href="impressum.html" class="text-white-50 text-decoration-none text-footer-link">Impressum</a></li>
+            <li class="mb-2"><a href="about.html" class="text-white-50 text-decoration-none text-footer-link">About Us</a></li>
+            <li><a href="blog.html" class="text-white-50 text-decoration-none text-footer-link">Blogs</a></li>
+          </ul>
+        </div>
+
+        <div class="col-6 col-md-3">
+          <p class="footer-link-label">Services</p>
+          <ul class="list-unstyled mb-0">
+            <li class="mb-2"><a href="services-devops.html" class="text-white-50 text-decoration-none text-footer-link">Software Development</a></li>
+            <li class="mb-2"><a href="#" class="text-white-50 text-decoration-none text-footer-link">DevOps</a></li>
+            <li class="mb-2"><a href="#" class="text-white-50 text-decoration-none text-footer-link">Infrastructure</a></li>
+            <li class="mb-2"><a href="#" class="text-white-50 text-decoration-none text-footer-link">IT Security</a></li>
+            <li><a href="#" class="text-white-50 text-decoration-none text-footer-link">Agile</a></li>
+          </ul>
+        </div>
+
+        <div class="col-6 col-md-3">
+          <p class="footer-link-label">Legal</p>
+          <ul class="list-unstyled mb-0">
+            <li class="mb-2"><a href="#" class="text-white-50 text-decoration-none text-footer-link">Privacy Policy</a></li>
+            <li class="mb-2"><a href="#" class="text-white-50 text-decoration-none text-footer-link">Terms of Service</a></li>
+            <li><a href="impressum.html" class="text-white-50 text-decoration-none text-footer-link">Impressum</a></li>
+          </ul>
+        </div>
+
+        <div class="col-6 col-md-3">
+          <p class="footer-link-label">Contact</p>
+          <ul class="list-unstyled mb-3">
+            <li class="mb-2 d-flex align-items-center gap-2 text-footer-link text-footer-dim">
+              <i class="bi bi-envelope text-sabh-primary"></i> support@sabhriti.com
+            </li>
+            <li class="d-flex align-items-center gap-2 text-footer-link text-footer-dim">
+              <i class="bi bi-telephone text-sabh-primary"></i> +66 2399 1145
+            </li>
+          </ul>
+          <div class="d-flex gap-3 mt-3">
+            <a href="#" class="text-white-50 fs-5"><i class="bi bi-linkedin"></i></a>
+            <a href="#" class="text-white-50 fs-5"><i class="bi bi-github"></i></a>
+            <a href="#" class="text-white-50 fs-5"><i class="bi bi-twitter-x"></i></a>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </div>
+
+  <!-- Bottom bar -->
+  <div class="py-4">
+    <div class="container-xl px-3 px-lg-4">
+      <div class="row align-items-center g-3">
+
+        <div class="col-md-4">
+          <a href="index.html" class="d-inline-flex align-items-center gap-2 text-decoration-none">
+            <img src="assets/images/logo.png" width="31" height="34" alt="Sabhriti" />
+            <span class="fw-bold text-white brand-name-foot">Sabhriti</span>
+          </a>
+        </div>
+
+        <div class="col-md-4 text-md-center">
+          <span class="text-footer-copy text-footer-faint">© 2024 Sabhriti. All rights reserved.</span>
+        </div>
+
+        <div class="col-md-4 text-md-end d-flex align-items-center justify-content-md-end gap-3">
+          <a href="#" class="text-white-50 text-decoration-none text-footer-copy">Privacy</a>
+          <span class="text-footer-sep">·</span>
+          <a href="#" class="text-white-50 text-decoration-none text-footer-copy">Data Policy</a>
+        </div>
+
+      </div>
+    </div>
+  </div>
+
+</footer>
+
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+<script src="assets/js/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,302 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="icon" type="image/x-icon" href="assets/images/favicon.ico" />
+  <link rel="icon" type="image/png" sizes="32x32" href="assets/images/favicon-32.png" />
+  <link rel="icon" type="image/png" sizes="16x16" href="assets/images/favicon-16.png" />
+  <link rel="apple-touch-icon" sizes="180x180" href="assets/images/apple-touch-icon.png" />
+  <meta name="description" content="Insights on DevOps, software development, cloud infrastructure, and digital transformation from the Sabhriti team." />
+  <title>Blog — Sabhriti</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,300;0,400;0,500;0,600;0,700;1,300;1,400&family=Outfit:wght@400;600;700&display=swap" rel="stylesheet" />
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" />
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet" />
+
+  <link rel="stylesheet" href="assets/css/theme.css" />
+</head>
+<body>
+
+<!-- ══ NAVBAR ══ -->
+<nav id="mainNav" class="navbar navbar-expand-lg fixed-top">
+  <div class="container-xl px-3 px-lg-4">
+
+    <a class="navbar-brand d-flex align-items-center gap-2 text-decoration-none" href="index.html">
+      <img src="assets/images/logo.png" width="37" height="40" alt="Sabhriti logo" />
+      <span class="fw-bold brand-name-sm text-sabh-body">Sabhriti</span>
+    </a>
+
+    <button class="navbar-toggler border-0" type="button"
+            data-bs-toggle="collapse" data-bs-target="#navMenu">
+      <span class="navbar-toggler-icon toggler-invert"></span>
+    </button>
+
+    <div class="collapse navbar-collapse" id="navMenu">
+      <ul class="navbar-nav mx-auto gap-lg-2 pt-3 pt-lg-0">
+        <li class="nav-item"><a class="nav-link px-3 fw-normal" href="index.html">Home</a></li>
+        <li class="nav-item dropdown">
+          <a class="nav-link dropdown-toggle px-3 fw-normal" href="#" data-bs-toggle="dropdown">Services</a>
+          <ul class="dropdown-menu border-0 shadow-sm dropdown-menu-200">
+            <li><a class="dropdown-item py-2" href="services-devops.html">Software Development</a></li>
+            <li><a class="dropdown-item py-2" href="#">DevOps</a></li>
+            <li><a class="dropdown-item py-2" href="#">IT Security</a></li>
+            <li><a class="dropdown-item py-2" href="#">Infrastructure</a></li>
+          </ul>
+        </li>
+        <li class="nav-item"><a class="nav-link px-3 fw-normal" href="about.html">About Us</a></li>
+        <li class="nav-item"><a class="nav-link px-3 fw-normal" href="impressum.html">Impressum</a></li>
+        <li class="nav-item"><a class="nav-link px-3 fw-normal active" href="blog.html">Blogs</a></li>
+      </ul>
+      <a href="contact.html" class="btn btn-accent mb-3 mb-lg-0">Contact Us</a>
+    </div>
+  </div>
+</nav>
+
+
+<!-- ══ MAIN CONTENT ══ -->
+<main class="section-pad blog-main-pad">
+  <div class="container-xl px-3 px-lg-4">
+
+    <!-- Page heading -->
+    <h1 class="fw-medium mb-5 heading-page text-sabh-body">
+      Blog <span class="text-sabh-alt">Insights</span>
+    </h1>
+
+    <!-- ── Featured article (split hero) ── -->
+    <div class="featured-article">
+      <div class="row g-0 g-lg-5 align-items-stretch position-relative">
+        <div class="col-lg-6 mb-4 mb-lg-0">
+          <img src="assets/images/blog-devops-practices.png"
+               class="featured-img w-100"
+               alt="How Modern DevOps Practices Are Transforming Business Operations" />
+        </div>
+        <div class="col-lg-6 d-flex flex-column justify-content-center">
+          <span class="featured-eyebrow">Featured</span>
+          <p class="article-date">January 15, 2024</p>
+          <h2 class="featured-title">How Modern DevOps Practices Are Transforming Business Operations</h2>
+          <p class="featured-desc">
+            Discover how continuous integration, automated pipelines, and collaborative culture shifts
+            are helping organizations ship faster, reduce downtime, and improve software quality at scale.
+            A must-read for engineering leaders navigating the pace of modern delivery.
+          </p>
+          <a href="blog-detail.html" class="read-more stretched-link">Read More &rarr;</a>
+        </div>
+      </div>
+    </div>
+
+    <!-- ── Article list ── -->
+    <div class="mb-5">
+
+      <!-- Article 2 -->
+      <div class="article-item py-4">
+        <div class="d-flex flex-column flex-md-row gap-4 align-items-md-start position-relative">
+          <img src="assets/images/blog-kubernetes.png"
+               class="article-thumb" alt="Building Scalable Infrastructure with Kubernetes" />
+          <div class="flex-grow-1">
+            <p class="article-date">February 08, 2024</p>
+            <h2 class="article-title">Building Scalable Infrastructure With Kubernetes And Cloud-Native Tools</h2>
+            <p class="article-desc">
+              A deep dive into container orchestration strategies, resource management, and the cloud-native
+              ecosystem — helping engineering teams build resilient systems that scale on demand.
+            </p>
+            <a href="blog-detail.html" class="read-more stretched-link">Read More &rarr;</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Article 3 -->
+      <div class="article-item py-4">
+        <div class="d-flex flex-column flex-md-row gap-4 align-items-md-start position-relative">
+          <img src="assets/images/blog-zero-trust.png"
+               class="article-thumb" alt="The Future of IT Security: Zero Trust Architecture" />
+          <div class="flex-grow-1">
+            <p class="article-date">March 22, 2024</p>
+            <h2 class="article-title">The Future Of IT Security: Zero Trust Architecture Explained</h2>
+            <p class="article-desc">
+              Traditional perimeter-based security is no longer enough. Learn why zero trust principles —
+              verify explicitly, use least privilege, assume breach — are becoming the standard for modern enterprises.
+            </p>
+            <a href="blog-detail.html" class="read-more stretched-link">Read More &rarr;</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Article 4 -->
+      <div class="article-item py-4">
+        <div class="d-flex flex-column flex-md-row gap-4 align-items-md-start position-relative">
+          <img src="assets/images/blog-agile.png"
+               class="article-thumb" alt="Agile Methodologies in 2024" />
+          <div class="flex-grow-1">
+            <p class="article-date">April 10, 2024</p>
+            <h2 class="article-title">Agile Methodologies In 2024: What Works And What Doesn't</h2>
+            <p class="article-desc">
+              After years of widespread adoption, agile has evolved — and fragmented. We examine which
+              frameworks are delivering real value and where teams are running into the same old problems
+              dressed in new vocabulary.
+            </p>
+            <a href="blog-detail.html" class="read-more stretched-link">Read More &rarr;</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Article 5 -->
+      <div class="article-item py-4">
+        <div class="d-flex flex-column flex-md-row gap-4 align-items-md-start position-relative">
+          <img src="assets/images/blog-digital-transform.png"
+               class="article-thumb" alt="Digital Transformation Roadmap for Enterprises" />
+          <div class="flex-grow-1">
+            <p class="article-date">May 01, 2024</p>
+            <h2 class="article-title">Digital Transformation Roadmap: A Step-By-Step Guide For Enterprises</h2>
+            <p class="article-desc">
+              From legacy modernization to process automation and cultural change management — a practical
+              framework for organizations navigating end-to-end digital transformation without losing momentum.
+            </p>
+            <a href="blog-detail.html" class="read-more stretched-link">Read More &rarr;</a>
+          </div>
+        </div>
+      </div>
+
+    </div><!-- /article list -->
+
+    <!-- ── Pagination ── -->
+    <nav aria-label="Blog pagination" class="mb-2">
+      <ul class="pagination justify-content-center flex-wrap gap-1">
+        <li class="page-item">
+          <a class="page-link rounded-2" href="#" aria-label="Previous">
+            <i class="bi bi-chevron-left"></i> Previous
+          </a>
+        </li>
+        <li class="page-item active"><a class="page-link rounded-2" href="#">1</a></li>
+        <li class="page-item"><a class="page-link rounded-2" href="#">2</a></li>
+        <li class="page-item"><a class="page-link rounded-2" href="#">3</a></li>
+        <li class="page-item"><a class="page-link rounded-2" href="#">4</a></li>
+        <li class="page-item"><a class="page-link rounded-2" href="#">5</a></li>
+        <li class="page-item">
+          <a class="page-link rounded-2" href="#" aria-label="Next">
+            Next <i class="bi bi-chevron-right"></i>
+          </a>
+        </li>
+      </ul>
+    </nav>
+
+  </div>
+</main>
+
+
+<!-- ══ FOOTER ══ -->
+<footer class="footer-bottom text-white">
+
+  <!-- Newsletter -->
+  <div class="border-bottom py-5 footer-border">
+    <div class="container-xl px-3 px-lg-4">
+      <div class="row align-items-center g-4">
+        <div class="col-lg-5">
+          <h3 class="fw-bold mb-1 text-newsletter-heading">Stay Updated with Sabhriti</h3>
+          <p class="mb-0 text-footer-dim text-newsletter">
+            Practical insights on automation, DevOps, and software delivery — no fluff.
+          </p>
+        </div>
+        <div class="col-lg-7">
+          <div class="d-flex flex-wrap gap-3">
+            <input type="email" class="form-control input-newsletter input-newsletter-reset rounded-2 flex-grow-1 mw-newsletter"
+                   placeholder="your@email.com" />
+            <button class="btn btn-accent rounded-2 px-4 py-2">Subscribe</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Links -->
+  <div class="border-bottom py-5 footer-border">
+    <div class="container-xl px-3 px-lg-4">
+      <div class="row g-4">
+
+        <div class="col-6 col-md-3">
+          <p class="footer-link-label">Navigation</p>
+          <ul class="list-unstyled mb-0">
+            <li class="mb-2"><a href="index.html" class="text-white-50 text-decoration-none text-footer-link">Home</a></li>
+            <li class="mb-2"><a href="#" class="text-white-50 text-decoration-none text-footer-link">Services</a></li>
+            <li class="mb-2"><a href="impressum.html" class="text-white-50 text-decoration-none text-footer-link">Impressum</a></li>
+            <li class="mb-2"><a href="about.html" class="text-white-50 text-decoration-none text-footer-link">About Us</a></li>
+            <li><a href="blog.html" class="text-white-50 text-decoration-none text-footer-link">Blogs</a></li>
+          </ul>
+        </div>
+
+        <div class="col-6 col-md-3">
+          <p class="footer-link-label">Services</p>
+          <ul class="list-unstyled mb-0">
+            <li class="mb-2"><a href="services-devops.html" class="text-white-50 text-decoration-none text-footer-link">Software Development</a></li>
+            <li class="mb-2"><a href="#" class="text-white-50 text-decoration-none text-footer-link">DevOps</a></li>
+            <li class="mb-2"><a href="#" class="text-white-50 text-decoration-none text-footer-link">Infrastructure</a></li>
+            <li class="mb-2"><a href="#" class="text-white-50 text-decoration-none text-footer-link">IT Security</a></li>
+            <li><a href="#" class="text-white-50 text-decoration-none text-footer-link">Agile</a></li>
+          </ul>
+        </div>
+
+        <div class="col-6 col-md-3">
+          <p class="footer-link-label">Legal</p>
+          <ul class="list-unstyled mb-0">
+            <li class="mb-2"><a href="#" class="text-white-50 text-decoration-none text-footer-link">Privacy Policy</a></li>
+            <li class="mb-2"><a href="#" class="text-white-50 text-decoration-none text-footer-link">Terms of Service</a></li>
+            <li><a href="impressum.html" class="text-white-50 text-decoration-none text-footer-link">Impressum</a></li>
+          </ul>
+        </div>
+
+        <div class="col-6 col-md-3">
+          <p class="footer-link-label">Contact</p>
+          <ul class="list-unstyled mb-3">
+            <li class="mb-2 d-flex align-items-center gap-2 text-footer-link text-footer-dim">
+              <i class="bi bi-envelope text-sabh-primary"></i> support@sabhriti.com
+            </li>
+            <li class="d-flex align-items-center gap-2 text-footer-link text-footer-dim">
+              <i class="bi bi-telephone text-sabh-primary"></i> +66 2399 1145
+            </li>
+          </ul>
+          <div class="d-flex gap-3 mt-3">
+            <a href="#" class="text-white-50 fs-5"><i class="bi bi-linkedin"></i></a>
+            <a href="#" class="text-white-50 fs-5"><i class="bi bi-github"></i></a>
+            <a href="#" class="text-white-50 fs-5"><i class="bi bi-twitter-x"></i></a>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </div>
+
+  <!-- Bottom bar -->
+  <div class="py-4">
+    <div class="container-xl px-3 px-lg-4">
+      <div class="row align-items-center g-3">
+
+        <div class="col-md-4">
+          <a href="index.html" class="d-inline-flex align-items-center gap-2 text-decoration-none">
+            <img src="assets/images/logo.png" width="31" height="34" alt="Sabhriti" />
+            <span class="fw-bold text-white brand-name-foot">Sabhriti</span>
+          </a>
+        </div>
+
+        <div class="col-md-4 text-md-center">
+          <span class="text-footer-copy text-footer-faint">© 2024 Sabhriti. All rights reserved.</span>
+        </div>
+
+        <div class="col-md-4 text-md-end d-flex align-items-center justify-content-md-end gap-3">
+          <a href="#" class="text-white-50 text-decoration-none text-footer-copy">Privacy</a>
+          <span class="text-footer-sep">·</span>
+          <a href="#" class="text-white-50 text-decoration-none text-footer-copy">Data Policy</a>
+        </div>
+
+      </div>
+    </div>
+  </div>
+
+</footer>
+
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+<script src="assets/js/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,517 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="icon" type="image/x-icon" href="assets/images/favicon.ico" />
+  <link rel="icon" type="image/png" sizes="32x32" href="assets/images/favicon-32.png" />
+  <link rel="icon" type="image/png" sizes="16x16" href="assets/images/favicon-16.png" />
+  <link rel="apple-touch-icon" sizes="180x180" href="assets/images/apple-touch-icon.png" />
+  <meta name="description" content="What is the cost of developing an app? Sabhriti breaks down common myths and the real cost factors for business owners." />
+  <title>What Is The Cost Of Developing an App? — Sabhriti Blog</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,300;0,400;0,500;0,600;0,700;1,300;1,400&family=Outfit:wght@400;600;700&display=swap" rel="stylesheet" />
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" />
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet" />
+
+  <link rel="stylesheet" href="assets/css/theme.css" />
+</head>
+<body>
+
+<!-- ══ NAVBAR ══ -->
+<nav id="mainNav" class="navbar navbar-expand-lg fixed-top">
+  <div class="container-xl px-3 px-lg-4">
+
+    <a class="navbar-brand d-flex align-items-center gap-2 text-decoration-none" href="index.html">
+      <img src="assets/images/logo.png" width="37" height="40" alt="Sabhriti logo" />
+      <span class="fw-bold brand-name-sm text-sabh-body">Sabhriti</span>
+    </a>
+
+    <button class="navbar-toggler border-0" type="button"
+            data-bs-toggle="collapse" data-bs-target="#navMenu">
+      <span class="navbar-toggler-icon toggler-invert"></span>
+    </button>
+
+    <div class="collapse navbar-collapse" id="navMenu">
+      <ul class="navbar-nav mx-auto gap-lg-2 pt-3 pt-lg-0">
+        <li class="nav-item"><a class="nav-link px-3 fw-normal" href="index.html">Home</a></li>
+        <li class="nav-item dropdown">
+          <a class="nav-link dropdown-toggle px-3 fw-normal" href="#" data-bs-toggle="dropdown">Services</a>
+          <ul class="dropdown-menu border-0 shadow-sm dropdown-menu-200">
+            <li><a class="dropdown-item py-2" href="services-devops.html">Software Development</a></li>
+            <li><a class="dropdown-item py-2" href="#">DevOps</a></li>
+            <li><a class="dropdown-item py-2" href="#">IT Security</a></li>
+            <li><a class="dropdown-item py-2" href="#">Infrastructure</a></li>
+          </ul>
+        </li>
+        <li class="nav-item"><a class="nav-link px-3 fw-normal" href="impressum.html">Impressum</a></li>
+        <li class="nav-item"><a class="nav-link px-3 fw-normal" href="about.html">About Us</a></li>
+        <li class="nav-item"><a class="nav-link px-3 fw-normal active" href="blog.html">Blogs</a></li>
+      </ul>
+      <a href="contact.html" class="btn btn-accent mb-3 mb-lg-0">Contact Us</a>
+    </div>
+  </div>
+</nav>
+
+
+<!-- ══ MAIN CONTENT ══ -->
+<main class="blog-detail-main">
+  <div class="container-xl px-3 px-lg-4">
+
+    <!-- Breadcrumb -->
+    <p class="breadcrumb-nav mb-3">
+      <a href="blog.html">Blog</a>
+      <span class="sep"><i class="bi bi-chevron-right bi-chevron-xs"></i></span>
+      <span>What Is The Cost Of Developing an App? Busting Common Myths</span>
+    </p>
+
+    <!-- Title -->
+    <h1 class="article-hero-title mb-5">
+      What Is The Cost Of Developing an App?<br class="d-none d-md-block"> Busting Common Myths
+    </h1>
+
+    <div class="row g-4 g-lg-5 align-items-start">
+
+      <!-- ── ARTICLE CONTENT ── -->
+      <article class="col-lg-8">
+
+        <!-- Hero image -->
+        <div class="article-img-wrap mb-4">
+          <img src="assets/images/blog-app-dev-cost.png"
+               alt="App development cost" class="article-hero-img" />
+        </div>
+
+        <!-- Author + social (mobile only) -->
+        <div class="d-lg-none author-block mb-4">
+          <div class="d-flex flex-wrap gap-4 align-items-start mb-3">
+            <div>
+              <p class="author-label">Published</p>
+              <p class="author-value">07 Feb 2023</p>
+            </div>
+            <div>
+              <p class="author-label">Author</p>
+              <p class="author-value">John Doe</p>
+            </div>
+          </div>
+          <div class="d-flex gap-3">
+            <a href="#" class="social-icon"><i class="bi bi-link-45deg"></i></a>
+            <a href="#" class="social-icon"><i class="bi bi-twitter-x"></i></a>
+            <a href="#" class="social-icon"><i class="bi bi-facebook"></i></a>
+            <a href="#" class="social-icon"><i class="bi bi-linkedin"></i></a>
+          </div>
+        </div>
+
+        <!-- TOC (mobile, collapsible) -->
+        <div class="d-lg-none mb-4">
+          <button class="toc-toggle-btn" data-bs-toggle="collapse" data-bs-target="#tocMobile"
+                  aria-expanded="false" aria-controls="tocMobile">
+            Table of Content
+            <i class="bi bi-chevron-down bi-chevron-sm" id="tocChevron"></i>
+          </button>
+          <div class="collapse" id="tocMobile">
+            <div class="toc-nav pt-3 ps-2">
+              <a href="#overview" class="toc-link">Understanding App Development Costs: An Overview</a>
+              <p class="toc-section-title mt-2 mb-0">Myths</p>
+              <div class="toc-subsection">
+                <a href="#myth-1" class="toc-link">Myth 1: Developing an App Is Always Expensive</a>
+                <a href="#myth-2" class="toc-link">Myth 2: The Price of an App Is Fixed</a>
+                <a href="#myth-3" class="toc-link">Myth 3: The More Features, the Higher the Cost</a>
+                <a href="#myth-4" class="toc-link">Myth 4: Only Large Companies Can Afford It</a>
+                <a href="#myth-5" class="toc-link">Myth 5: The Development Process Is Always Long</a>
+              </div>
+              <a href="#cost-factors" class="toc-link">Breaking Down the True Cost Factors</a>
+              <a href="#budgeting" class="toc-link">How to Budget for App Development Realistically</a>
+              <a href="#conclusion" class="toc-link">Conclusion: Planning for Success Without Breaking the Bank</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- ── Article body ── -->
+        <div class="article-body">
+
+          <p>
+            Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt
+            ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco
+            laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in
+            voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat
+            non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.
+          </p>
+
+          <!-- Section 1 -->
+          <section id="overview" class="article-section">
+            <h2 class="article-h2">Understanding App Development Costs: An Overview</h2>
+            <p>
+              Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt
+              ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco
+              laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in
+              voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat
+              non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.
+            </p>
+          </section>
+
+          <!-- Inline image -->
+          <div>
+            <div class="article-img-wrap">
+              <img src="assets/images/blog-app-dev-cost.png"
+                   alt="Development workflow illustration" />
+            </div>
+            <p class="article-img-caption">deserunt mollit anim id est laborum</p>
+          </div>
+
+          <!-- Section 2 -->
+          <section id="myths" class="article-section">
+            <h2 class="article-h2">Myths</h2>
+            <p>
+              Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt
+              ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco
+              laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in
+              voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat
+              non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.
+            </p>
+
+            <!-- Subsection: Myth 1 -->
+            <section id="myth-1">
+              <h3 class="article-h3">Myth 1: Developing an App Is Always Expensive</h3>
+              <p>
+                Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt
+                ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco
+                laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in
+                voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat
+                non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.
+              </p>
+            </section>
+
+            <!-- Subsection: Myth 2 -->
+            <section id="myth-2">
+              <h3 class="article-h3">Myth 2: The Price of an App Is Fixed</h3>
+              <p>
+                Contrary to popular belief, app development costs are highly variable and depend on
+                dozens of factors — from the complexity of features to the team's location and seniority.
+                Fixed-price quotes are rarely accurate without a full discovery phase. Ut enim ad minim
+                veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.
+              </p>
+            </section>
+
+            <!-- Subsection: Myth 3 -->
+            <section id="myth-3">
+              <h3 class="article-h3">Myth 3: The More Features, the Higher the Cost</h3>
+              <p>
+                More features don't always mean higher cost — it depends on implementation complexity.
+                A well-scoped MVP with fewer but deeply integrated features can cost more than a bloated
+                app with surface-level functionality. The key is prioritisation, not feature volume.
+              </p>
+            </section>
+
+            <!-- Subsection: Myth 4 -->
+            <section id="myth-4">
+              <h3 class="article-h3">Myth 4: Only Large Companies Can Afford App Development</h3>
+              <p>
+                With the rise of cloud platforms, open-source frameworks, and distributed development
+                teams, app development is more accessible than ever. Startups routinely ship production-
+                ready products on tight budgets by making smart architectural choices early.
+              </p>
+            </section>
+
+            <!-- Subsection: Myth 5 -->
+            <section id="myth-5">
+              <h3 class="article-h3">Myth 5: The Development Process Is Always Long</h3>
+              <p>
+                Development timelines scale with scope, not inherently with quality. Agile methodologies,
+                CI/CD pipelines, and reusable component libraries allow teams to ship meaningful versions
+                in weeks, not months. Proper planning is the real determinant of speed.
+              </p>
+            </section>
+          </section>
+
+          <!-- Section 3 -->
+          <section id="cost-factors" class="article-section">
+            <h2 class="article-h2">Breaking Down the True Cost Factors</h2>
+            <p>
+              The real cost of app development comes down to several concrete factors: team composition
+              and location, platform choices (iOS, Android, cross-platform), design complexity, third-party
+              integrations, and ongoing maintenance. Understanding each component lets you make informed
+              decisions rather than relying on vague estimates. Duis aute irure dolor in reprehenderit in
+              voluptate velit esse cillum dolore eu fugiat nulla pariatur.
+            </p>
+          </section>
+
+          <!-- Section 4 -->
+          <section id="budgeting" class="article-section">
+            <h2 class="article-h2">How to Budget for App Development Realistically</h2>
+            <p>
+              Realistic budgeting starts with a well-defined scope. Before any line of code is written,
+              invest in a discovery workshop: map user journeys, define must-have vs. nice-to-have
+              features, and establish measurable success criteria. Then build in contingency — typically
+              15–20% of your total estimate — for the unknowns that always surface mid-project.
+            </p>
+          </section>
+
+          <!-- Section 5 -->
+          <section id="conclusion" class="article-section">
+            <h2 class="article-h2">Conclusion: Planning for Success Without Breaking the Bank</h2>
+            <p>
+              App development costs are manageable when you approach them with transparency, clear
+              scope, and the right partner. The myths explored in this article often lead teams to
+              over-spend on the wrong things or under-invest in the areas that matter most. Focus on
+              value delivered per dollar, not on absolute cost — and you'll ship better products faster.
+            </p>
+          </section>
+
+        </div><!-- /article-body -->
+      </article>
+
+      <!-- ── SIDEBAR ── -->
+      <aside class="col-lg-4 d-none d-lg-block">
+        <div class="blog-sidebar">
+
+          <!-- Author block -->
+          <div class="author-block">
+            <div class="row g-3 mb-3">
+              <div class="col-6">
+                <p class="author-label">Published</p>
+                <p class="author-value">07 Feb 2023</p>
+              </div>
+              <div class="col-6">
+                <p class="author-label">Author</p>
+                <p class="author-value">John Doe</p>
+              </div>
+            </div>
+            <div class="d-flex gap-3">
+              <a href="#" class="social-icon"><i class="bi bi-link-45deg"></i></a>
+              <a href="#" class="social-icon"><i class="bi bi-twitter-x"></i></a>
+              <a href="#" class="social-icon"><i class="bi bi-facebook"></i></a>
+              <a href="#" class="social-icon"><i class="bi bi-linkedin"></i></a>
+            </div>
+          </div>
+
+          <!-- TOC -->
+          <h2 class="toc-heading">Table of Content</h2>
+          <nav class="toc-nav">
+            <a href="#overview">Understanding App Development Costs: An Overview</a>
+
+            <p class="toc-section-title mt-2 mb-0">Myths</p>
+            <div class="toc-subsection">
+              <a href="#myth-1">Myth 1: Developing an App Is Always Expensive</a>
+              <a href="#myth-2">Myth 2: The Price of an App Is Fixed</a>
+              <a href="#myth-3">Myth 3: The More Features, the Higher the Cost</a>
+              <a href="#myth-4">Myth 4: Only Large Companies Can Afford It</a>
+              <a href="#myth-5">Myth 5: The Development Process Is Always Long</a>
+            </div>
+
+            <a href="#cost-factors">Breaking Down the True Cost Factors</a>
+            <a href="#budgeting">How to Budget for App Development Realistically</a>
+            <a href="#conclusion">Conclusion: Planning for Success Without Breaking the Bank</a>
+          </nav>
+
+        </div>
+      </aside>
+
+    </div><!-- /row -->
+  </div>
+</main>
+
+
+<!-- ══ MORE LIKE THIS ══ -->
+<section class="py-5 related-section">
+  <div class="container-xl px-3 px-lg-4">
+
+    <h2 class="fw-medium mb-4 related-section-heading">More like this</h2>
+
+    <div class="mw-related">
+
+      <!-- Related 1 -->
+      <div class="related-item d-flex gap-3 gap-sm-4 align-items-start">
+        <img src="assets/images/blog-related-user-journey.png"
+             class="related-thumb" alt="Optimizing User Journeys" />
+        <div>
+          <p class="related-date">2024/04/24</p>
+          <p class="related-title">Optimizing User Journeys</p>
+          <p class="related-desc">
+            Enhance user satisfaction by optimizing their journey through your product or service.
+            Identify pain points, streamline interactions and convert more visitors into loyal customers.
+          </p>
+          <a href="#" class="read-more">Read more &rarr;</a>
+        </div>
+      </div>
+
+      <!-- Related 2 -->
+      <div class="related-item d-flex gap-3 gap-sm-4 align-items-start">
+        <img src="assets/images/blog-related-data-viz.png"
+             class="related-thumb" alt="Mastering Data Visualization" />
+        <div>
+          <p class="related-date">2024/04/24</p>
+          <p class="related-title">Mastering Data Visualization</p>
+          <p class="related-desc">
+            Unlock the potential of data visualization to communicate insights effectively. Learn to
+            choose the right charts, colors, and layouts to make your data tell a compelling story.
+          </p>
+          <a href="#" class="read-more">Read more &rarr;</a>
+        </div>
+      </div>
+
+    </div>
+
+    <!-- Read all blogs -->
+    <a href="blog.html" class="d-inline-flex align-items-center gap-2 read-more mt-2 read-more-sm">
+      <i class="bi bi-journal-text"></i> Read all blogs &rarr;
+    </a>
+
+  </div>
+</section>
+
+
+<!-- ══ FOOTER ══ -->
+<footer class="footer-bottom text-white">
+
+  <!-- Newsletter -->
+  <div class="border-bottom py-5 footer-border">
+    <div class="container-xl px-3 px-lg-4">
+      <div class="row align-items-center g-4">
+        <div class="col-lg-5">
+          <h3 class="fw-bold mb-1 text-newsletter-heading">Stay Updated with Sabhriti</h3>
+          <p class="mb-0 text-footer-dim text-newsletter">
+            Practical insights on automation, DevOps, and software delivery — no fluff.
+          </p>
+        </div>
+        <div class="col-lg-7">
+          <div class="d-flex flex-wrap gap-3">
+            <input type="email" class="form-control input-newsletter input-newsletter-reset rounded-2 flex-grow-1 mw-newsletter"
+                   placeholder="your@email.com" />
+            <button class="btn btn-accent rounded-2 px-4 py-2">Subscribe</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Links -->
+  <div class="border-bottom py-5 footer-border">
+    <div class="container-xl px-3 px-lg-4">
+      <div class="row g-4">
+
+        <div class="col-6 col-md-3">
+          <p class="footer-link-label">Navigation</p>
+          <ul class="list-unstyled mb-0">
+            <li class="mb-2"><a href="index.html" class="text-white-50 text-decoration-none text-footer-link">Home</a></li>
+            <li class="mb-2"><a href="#" class="text-white-50 text-decoration-none text-footer-link">Services</a></li>
+            <li class="mb-2"><a href="impressum.html" class="text-white-50 text-decoration-none text-footer-link">Impressum</a></li>
+            <li class="mb-2"><a href="about.html" class="text-white-50 text-decoration-none text-footer-link">About Us</a></li>
+            <li><a href="blog.html" class="text-white-50 text-decoration-none text-footer-link">Blogs</a></li>
+          </ul>
+        </div>
+
+        <div class="col-6 col-md-3">
+          <p class="footer-link-label">Services</p>
+          <ul class="list-unstyled mb-0">
+            <li class="mb-2"><a href="services-devops.html" class="text-white-50 text-decoration-none text-footer-link">Software Development</a></li>
+            <li class="mb-2"><a href="#" class="text-white-50 text-decoration-none text-footer-link">DevOps</a></li>
+            <li class="mb-2"><a href="#" class="text-white-50 text-decoration-none text-footer-link">Infrastructure</a></li>
+            <li class="mb-2"><a href="#" class="text-white-50 text-decoration-none text-footer-link">IT Security</a></li>
+            <li><a href="#" class="text-white-50 text-decoration-none text-footer-link">Agile</a></li>
+          </ul>
+        </div>
+
+        <div class="col-6 col-md-3">
+          <p class="footer-link-label">Legal</p>
+          <ul class="list-unstyled mb-0">
+            <li class="mb-2"><a href="#" class="text-white-50 text-decoration-none text-footer-link">Privacy Policy</a></li>
+            <li class="mb-2"><a href="#" class="text-white-50 text-decoration-none text-footer-link">Terms of Service</a></li>
+            <li><a href="impressum.html" class="text-white-50 text-decoration-none text-footer-link">Impressum</a></li>
+          </ul>
+        </div>
+
+        <div class="col-6 col-md-3">
+          <p class="footer-link-label">Contact</p>
+          <ul class="list-unstyled mb-3">
+            <li class="mb-2 d-flex align-items-center gap-2 text-footer-link text-footer-dim">
+              <i class="bi bi-envelope text-sabh-primary"></i> support@sabhriti.com
+            </li>
+            <li class="d-flex align-items-center gap-2 text-footer-link text-footer-dim">
+              <i class="bi bi-telephone text-sabh-primary"></i> +66 2399 1145
+            </li>
+          </ul>
+          <div class="d-flex gap-3 mt-3">
+            <a href="#" class="text-white-50 fs-5"><i class="bi bi-linkedin"></i></a>
+            <a href="#" class="text-white-50 fs-5"><i class="bi bi-github"></i></a>
+            <a href="#" class="text-white-50 fs-5"><i class="bi bi-twitter-x"></i></a>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </div>
+
+  <!-- Bottom bar -->
+  <div class="py-4">
+    <div class="container-xl px-3 px-lg-4">
+      <div class="row align-items-center g-3">
+        <div class="col-md-4">
+          <a href="index.html" class="d-inline-flex align-items-center gap-2 text-decoration-none">
+            <img src="assets/images/logo.png" width="31" height="34" alt="Sabhriti" />
+            <span class="fw-bold text-white brand-name-foot">Sabhriti</span>
+          </a>
+        </div>
+        <div class="col-md-4 text-md-center">
+          <span class="text-footer-copy text-footer-faint">© 2024 Sabhriti. All rights reserved.</span>
+        </div>
+        <div class="col-md-4 text-md-end d-flex align-items-center justify-content-md-end gap-3">
+          <a href="#" class="text-white-50 text-decoration-none text-footer-copy">Privacy</a>
+          <span class="text-footer-sep">·</span>
+          <a href="#" class="text-white-50 text-decoration-none text-footer-copy">Data Policy</a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+</footer>
+
+
+<script>
+  // TOC mobile chevron toggle
+  const tocCollapse = document.getElementById('tocMobile');
+  const tocChevron = document.getElementById('tocChevron');
+  if (tocCollapse) {
+    tocCollapse.addEventListener('show.bs.collapse', () => {
+      tocChevron.style.transform = 'rotate(180deg)';
+    });
+    tocCollapse.addEventListener('hide.bs.collapse', () => {
+      tocChevron.style.transform = 'rotate(0deg)';
+    });
+  }
+
+  // TOC active link via IntersectionObserver
+  const sections = document.querySelectorAll('section[id], article section[id]');
+  const tocLinks = document.querySelectorAll('.toc-nav a[href^="#"]');
+
+  const observerOptions = { rootMargin: '-15% 0% -75% 0%', threshold: 0 };
+  const observer = new IntersectionObserver((entries) => {
+    entries.forEach(entry => {
+      if (entry.isIntersecting) {
+        tocLinks.forEach(link => link.classList.remove('toc-active'));
+        const active = document.querySelectorAll(`.toc-nav a[href="#${entry.target.id}"]`);
+        active.forEach(a => a.classList.add('toc-active'));
+      }
+    });
+  }, observerOptions);
+
+  sections.forEach(s => observer.observe(s));
+
+  // Smooth scroll for TOC links
+  document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+    anchor.addEventListener('click', (e) => {
+      const target = document.querySelector(anchor.getAttribute('href'));
+      if (target) {
+        e.preventDefault();
+        const offset = 90;
+        const top = target.getBoundingClientRect().top + window.scrollY - offset;
+        window.scrollTo({ top, behavior: 'smooth' });
+      }
+    });
+  });
+</script>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+<script src="assets/js/main.js"></script>
+</body>
+</html>

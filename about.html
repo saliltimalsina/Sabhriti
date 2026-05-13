@@ -1,0 +1,511 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="icon" type="image/x-icon" href="assets/images/favicon.ico" />
+  <link rel="icon" type="image/png" sizes="32x32" href="assets/images/favicon-32.png" />
+  <link rel="icon" type="image/png" sizes="16x16" href="assets/images/favicon-16.png" />
+  <link rel="apple-touch-icon" sizes="180x180" href="assets/images/apple-touch-icon.png" />
+  <meta name="description" content="Learn about Sabhriti — a software engineering team helping businesses modernize, automate, and scale with precision." />
+  <title>About Us — Sabhriti</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,300;0,400;0,500;0,600;0,700;1,300;1,400&family=Outfit:wght@400;600;700&display=swap" rel="stylesheet" />
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" />
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet" />
+
+  <link rel="stylesheet" href="assets/css/theme.css" />
+</head>
+<body>
+
+<!-- ══ NAVBAR ══ -->
+<nav id="mainNav" class="navbar navbar-expand-lg fixed-top">
+  <div class="container-xl px-3 px-lg-4">
+
+    <a class="navbar-brand d-flex align-items-center gap-2 text-decoration-none" href="index.html">
+      <img src="assets/images/logo.png" width="37" height="40" alt="Sabhriti logo" />
+      <span class="fw-bold brand-name-sm text-sabh-body">Sabhriti</span>
+    </a>
+
+    <button class="navbar-toggler border-0" type="button"
+            data-bs-toggle="collapse" data-bs-target="#navMenu">
+      <span class="navbar-toggler-icon toggler-invert"></span>
+    </button>
+
+    <div class="collapse navbar-collapse" id="navMenu">
+      <ul class="navbar-nav mx-auto gap-lg-2 pt-3 pt-lg-0">
+        <li class="nav-item"><a class="nav-link px-3 fw-normal" href="index.html">Home</a></li>
+        <li class="nav-item dropdown">
+          <a class="nav-link dropdown-toggle px-3 fw-normal" href="#" data-bs-toggle="dropdown">Services</a>
+          <ul class="dropdown-menu border-0 shadow-sm dropdown-menu-200">
+            <li><a class="dropdown-item py-2" href="services-devops.html">Software Development</a></li>
+            <li><a class="dropdown-item py-2" href="#">DevOps</a></li>
+            <li><a class="dropdown-item py-2" href="#">IT Security</a></li>
+            <li><a class="dropdown-item py-2" href="#">Infrastructure</a></li>
+          </ul>
+        </li>
+        <li class="nav-item"><a class="nav-link px-3 fw-normal active" href="about.html">About Us</a></li>
+        <li class="nav-item"><a class="nav-link px-3 fw-normal" href="impressum.html">Impressum</a></li>
+        <li class="nav-item"><a class="nav-link px-3 fw-normal" href="blog.html">Blogs</a></li>
+      </ul>
+      <a href="contact.html" class="btn btn-accent mb-3 mb-lg-0">Contact Us</a>
+    </div>
+  </div>
+</nav>
+
+
+<main>
+
+<!-- ══ HERO BANNER ══ -->
+<div class="about-hero about-hero-mt">
+  <div class="container-xl px-3 px-lg-4 about-hero__content w-100">
+    <p class="about-hero__eyebrow">About Us</p>
+    <h1 class="fw-medium text-white mb-3 mw-prose-lg lh-sm about-hero-h1-size">
+      We build software that <span class="text-sabh-accent">matters.</span>
+    </h1>
+    <p class="text-sm text-white lh-relaxed mb-0 mw-prose-sm text-white-65">
+      Engineers, architects, and problem-solvers helping businesses modernize, automate, and scale — with precision and without the fluff.
+    </p>
+  </div>
+</div>
+
+
+<!-- ══ STATS ══ -->
+<div class="border-top border-bottom py-4 stats-bar">
+  <div class="container-xl px-3 px-lg-4">
+    <div class="row g-0 text-center">
+
+      <div class="col-6 col-md-3 stat-item py-3">
+        <p class="stat-number mb-0">150+</p>
+        <p class="stat-label">Projects Delivered</p>
+      </div>
+      <div class="col-6 col-md-3 stat-item py-3">
+        <p class="stat-number mb-0 text-sabh-primary">8+</p>
+        <p class="stat-label">Years of Experience</p>
+      </div>
+      <div class="col-6 col-md-3 stat-item py-3">
+        <p class="stat-number mb-0">40+</p>
+        <p class="stat-label">Happy Clients</p>
+      </div>
+      <div class="col-6 col-md-3 stat-item py-3">
+        <p class="stat-number mb-0 text-sabh-primary">12</p>
+        <p class="stat-label">Countries Served</p>
+      </div>
+
+    </div>
+  </div>
+</div>
+
+
+<!-- ══ MISSION ══ -->
+<section class="section-pad">
+  <div class="container-xl px-3 px-lg-4">
+    <div class="row align-items-center g-4 g-lg-5">
+
+      <div class="col-lg-6 d-flex align-items-center justify-content-center">
+        <div class="position-relative w-100 img-badge-wrap-equal">
+          <img src="assets/images/team-approach.jpg" alt="Mission"
+               class="img-fluid rounded-3 shadow w-100 mission-img" />
+
+          <!-- Uptime badge -->
+          <div class="stat-badge position-absolute bottom-0 start-0 bg-sabh-primary rounded-3 p-3 text-white text-center shadow-lg badge-uptime-offset">
+            <i class="bi bi-activity d-block mb-1 text-icon-lg"></i>
+            <div class="fw-bold lh-1 mb-1 text-badge-num-lg">99.9%</div>
+            <div class="text-xxs fw-medium opacity-90">Uptime SLA</div>
+          </div>
+
+          <!-- Speed badge -->
+          <div class="position-absolute top-0 end-0 bg-white rounded-3 shadow-lg p-3 overflow-hidden badge-speed-box">
+            <div class="position-absolute top-0 end-0 bg-sabh-accent badge-corner-accent"></div>
+            <div class="fw-bold lh-1 mb-1 text-badge-num-md text-near-black">75%</div>
+            <div class="text-xxs fw-medium text-muted-soft">Faster Delivery</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-lg-6">
+        <h2 class="fw-medium mb-4 heading-sm text-sabh-body">
+          Built on the belief that good software <span class="text-sabh-alt">changes everything.</span>
+        </h2>
+        <p class="text-sm text-body-muted lh-relaxed mb-5">
+          We founded Sabhriti to close the gap between business ambition and technical execution.
+          We work as an extension of your team — not a vendor — bringing engineering depth,
+          pragmatic architecture, and a bias for shipping things that actually work.
+        </p>
+        <div class="d-flex flex-column gap-4">
+          <div class="value-item">
+            <p class="value-title">Engineering-first culture</p>
+            <p class="value-desc">We write code we're proud to maintain, not just code that ships.</p>
+          </div>
+          <div class="value-item">
+            <p class="value-title">Radical transparency</p>
+            <p class="value-desc">No black boxes. You always know what we're building and why.</p>
+          </div>
+          <div class="value-item">
+            <p class="value-title">Outcome over output</p>
+            <p class="value-desc">We measure success by business impact, not lines of code.</p>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+
+<!-- ══ HOW WE WORK ══ -->
+<section class="section-pad bg-light-gray">
+  <div class="container-xl px-3 px-lg-4">
+
+    <h2 class="fw-medium mb-5 heading-sm text-sabh-body">
+      How we <span class="text-sabh-alt">work</span>
+    </h2>
+
+    <div class="row g-4">
+
+      <div class="col-sm-6 col-lg-3">
+        <div class="card h-100 border-0 shadow-sm feature-card p-4">
+          <div class="mb-3">
+            <i class="bi bi-search fs-4 text-sabh-primary"></i>
+          </div>
+          <h4 class="fw-semibold mb-2 fs-6">01 — Discover</h4>
+          <p class="mb-0 text-xs text-body-muted lh-body-lg">
+            We map your domain, constraints, and goals before writing a single line of code. Workshops, not assumptions.
+          </p>
+        </div>
+      </div>
+
+      <div class="col-sm-6 col-lg-3">
+        <div class="card h-100 border-0 shadow-sm feature-card p-4">
+          <div class="mb-3">
+            <i class="bi bi-pencil-square fs-4 text-sabh-primary"></i>
+          </div>
+          <h4 class="fw-semibold mb-2 fs-6">02 — Design</h4>
+          <p class="mb-0 text-xs text-body-muted lh-body-lg">
+            Architecture decisions documented, trade-offs explained, interfaces agreed upon — before development begins.
+          </p>
+        </div>
+      </div>
+
+      <div class="col-sm-6 col-lg-3">
+        <div class="card h-100 border-0 shadow-sm feature-card p-4">
+          <div class="mb-3">
+            <i class="bi bi-code-slash fs-4 text-sabh-primary"></i>
+          </div>
+          <h4 class="fw-semibold mb-2 fs-6">03 — Build</h4>
+          <p class="mb-0 text-xs text-body-muted lh-body-lg">
+            Iterative sprints, CI/CD from day one, and code reviews that catch problems early — not after go-live.
+          </p>
+        </div>
+      </div>
+
+      <div class="col-sm-6 col-lg-3">
+        <div class="card h-100 border-0 shadow-sm feature-card p-4">
+          <div class="mb-3">
+            <i class="bi bi-graph-up-arrow fs-4 text-sabh-primary"></i>
+          </div>
+          <h4 class="fw-semibold mb-2 fs-6">04 — Scale</h4>
+          <p class="mb-0 text-xs text-body-muted lh-body-lg">
+            Monitoring, documentation, and knowledge transfer so your team can own and grow what we built together.
+          </p>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+
+<!-- ══ TEAM ══ -->
+<section class="section-pad">
+  <div class="container-xl px-3 px-lg-4">
+
+    <h2 class="fw-medium mb-5 heading-sm text-sabh-body">
+      The <span class="text-sabh-alt">team</span>
+    </h2>
+
+    <div class="row g-4">
+
+      <div class="col-6 col-md-4 col-lg-3">
+        <div class="team-card">
+          <div class="team-initials">AK</div>
+          <p class="team-name">Arjun Khadka</p>
+          <p class="team-role">Co-founder & CTO</p>
+          <a href="#" class="text-decoration-none team-social-link">
+            <i class="bi bi-linkedin"></i>
+          </a>
+        </div>
+      </div>
+
+      <div class="col-6 col-md-4 col-lg-3">
+        <div class="team-card">
+          <div class="team-initials">SR</div>
+          <p class="team-name">Sita Rai</p>
+          <p class="team-role">Head of Engineering</p>
+          <a href="#" class="text-decoration-none team-social-link">
+            <i class="bi bi-linkedin"></i>
+          </a>
+        </div>
+      </div>
+
+      <div class="col-6 col-md-4 col-lg-3">
+        <div class="team-card">
+          <div class="team-initials">PT</div>
+          <p class="team-name">Prakash Thapa</p>
+          <p class="team-role">Lead DevOps Engineer</p>
+          <a href="#" class="text-decoration-none team-social-link">
+            <i class="bi bi-linkedin"></i>
+          </a>
+        </div>
+      </div>
+
+      <div class="col-6 col-md-4 col-lg-3">
+        <div class="team-card">
+          <div class="team-initials">MS</div>
+          <p class="team-name">Maya Sharma</p>
+          <p class="team-role">Product & Design Lead</p>
+          <a href="#" class="text-decoration-none team-social-link">
+            <i class="bi bi-linkedin"></i>
+          </a>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+
+<!-- ══ OFFICES ══ -->
+<section class="section-pad bg-light-gray">
+  <div class="container-xl px-3 px-lg-4">
+
+    <h2 class="fw-medium mb-2 heading-sm text-sabh-body">
+      Our <span class="text-sabh-alt">offices</span>
+    </h2>
+    <p class="mb-5 text-sm text-body-faint mw-prose-sm">
+      Two locations. One team. Built to serve clients across Europe and South Asia.
+    </p>
+
+    <div class="row g-4 g-lg-5">
+
+      <!-- Germany -->
+      <div class="col-md-6">
+        <img src="https://images.unsplash.com/photo-1467269204594-9661b134dd2b?w=900&q=80"
+             class="office-img" alt="Cologne, Germany" />
+        <h3 class="office-city">🇩🇪 Cologne, Germany</h3>
+        <p class="office-co">Sabhriti Solutions</p>
+        <div class="office-line"><i class="bi bi-geo-alt"></i><span>Frankfurter Straße 214<br>Cologne, Germany</span></div>
+        <div class="office-line"><i class="bi bi-telephone"></i><span>+49 17680369279</span></div>
+        <div class="office-reg-block">
+          <p class="office-reg-title">Company Information</p>
+          <p class="office-reg-row"><strong>VAT Identification Number:</strong> DE435759180</p>
+          <p class="office-reg-row mb-0"><strong>Tax Number:</strong> 216/5017/3637</p>
+        </div>
+      </div>
+
+      <!-- Nepal -->
+      <div class="col-md-6">
+        <img src="assets/images/about-hero.jpg"
+             class="office-img office-img-nepal"
+             alt="Taplejung, Nepal" />
+        <h3 class="office-city">🇳🇵 Taplejung, Nepal</h3>
+        <p class="office-co">Sabhriti Solution Pvt. Ltd.</p>
+        <div class="office-line"><i class="bi bi-geo-alt"></i><span>Fungling - 4, Taplejung<br>Koshi 57500</span></div>
+        <div class="office-line"><i class="bi bi-telephone"></i><span>9818270574</span></div>
+        <div class="office-reg-block">
+          <p class="office-reg-title">Company Information</p>
+          <p class="office-reg-row"><strong>Registration Number:</strong> 305737/079/080</p>
+          <p class="office-reg-row mb-0"><strong>PAN Number:</strong> 610433429</p>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+
+<!-- ══ CONTACT FORM ══ -->
+<section class="section-pad bg-white">
+  <div class="container-xl px-3 px-lg-4">
+    <div class="row align-items-start g-4 g-lg-5">
+
+      <div class="col-lg-6">
+        <h2 class="fw-bold mb-2 heading-md">
+          Let's Build Something <span class="text-sabh-alt">Great Together</span>
+        </h2>
+        <p class="mb-5 text-sm lh-base text-gray-body lh-body-lg">
+          Have a project in mind? We'd love to hear about it. Tell us what you're building and we'll get back to you within one business day.
+        </p>
+
+        <form>
+          <div class="mb-3">
+            <label class="form-label-sabh">Your Name <span class="required-note">(required)</span></label>
+            <div class="row g-2">
+              <div class="col-6">
+                <label class="form-label-small">First Name</label>
+                <input type="text" class="form-control form-control-sabh" />
+              </div>
+              <div class="col-6">
+                <label class="form-label-small">Last Name</label>
+                <input type="text" class="form-control form-control-sabh" />
+              </div>
+            </div>
+          </div>
+          <div class="mb-3">
+            <label class="form-label-sabh">Email <span class="required-note">(required)</span></label>
+            <input type="email" class="form-control form-control-sabh" />
+          </div>
+          <div class="mb-3">
+            <label class="form-label-sabh">Your Company Name</label>
+            <input type="text" class="form-control form-control-sabh" />
+          </div>
+          <div class="mb-3">
+            <label class="form-label-sabh">Phone</label>
+            <div class="row g-2">
+              <div class="col-5">
+                <label class="form-label-small">Country</label>
+                <select class="form-select form-control-sabh select-sabh">
+                  <option>Nepal</option>
+                  <option>Germany</option>
+                  <option>USA</option>
+                </select>
+              </div>
+              <div class="col-7">
+                <label class="form-label-small">Number</label>
+                <input type="tel" class="form-control form-control-sabh" placeholder="+977" />
+              </div>
+            </div>
+          </div>
+          <div class="mb-3">
+            <label class="form-label-sabh">Subject</label>
+            <input type="text" class="form-control form-control-sabh" />
+          </div>
+          <div class="mb-4">
+            <label class="form-label-sabh">Project details</label>
+            <textarea class="form-control form-control-sabh"></textarea>
+          </div>
+          <button type="submit" class="btn btn-accent px-5">Let's Talk</button>
+        </form>
+      </div>
+
+      <div class="col-lg-6 d-none d-lg-block pt-2">
+        <img src="assets/images/about-hero.jpg" class="w-100 contact-img contact-img-np" alt="Contact" />
+      </div>
+
+    </div>
+  </div>
+</section>
+
+
+</main>
+
+
+<!-- ══ FOOTER ══ -->
+<footer class="footer-bottom text-white">
+
+  <div class="border-bottom py-5 footer-border">
+    <div class="container-xl px-3 px-lg-4">
+      <div class="row align-items-center g-4">
+        <div class="col-lg-5">
+          <h3 class="fw-bold mb-1 text-newsletter-heading">Stay in the loop</h3>
+          <p class="mb-0 text-footer-dim text-newsletter">
+            Practical insights on automation, DevOps, and software delivery — no fluff.
+          </p>
+        </div>
+        <div class="col-lg-7">
+          <div class="d-flex flex-wrap gap-3">
+            <input type="email" class="form-control input-newsletter input-newsletter-reset rounded-2 flex-grow-1 mw-newsletter"
+                   placeholder="your@email.com" />
+            <button class="btn btn-accent rounded-2 px-4 py-2">Subscribe</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="border-bottom py-5 footer-border">
+    <div class="container-xl px-3 px-lg-4">
+      <div class="row g-4">
+
+        <div class="col-6 col-md-3">
+          <p class="footer-link-label">Navigation</p>
+          <ul class="list-unstyled mb-0">
+            <li class="mb-2"><a href="index.html" class="text-white-50 text-decoration-none text-footer-link">Home</a></li>
+            <li class="mb-2"><a href="#" class="text-white-50 text-decoration-none text-footer-link">Services</a></li>
+            <li class="mb-2"><a href="#" class="text-white-50 text-decoration-none text-footer-link">Impressum</a></li>
+            <li class="mb-2"><a href="about.html" class="text-white-50 text-decoration-none text-footer-link">About Us</a></li>
+            <li><a href="blog.html" class="text-white-50 text-decoration-none text-footer-link">Blogs</a></li>
+          </ul>
+        </div>
+
+        <div class="col-6 col-md-3">
+          <p class="footer-link-label">Services</p>
+          <ul class="list-unstyled mb-0">
+            <li class="mb-2"><a href="services-devops.html" class="text-white-50 text-decoration-none text-footer-link">Software Development</a></li>
+            <li class="mb-2"><a href="#" class="text-white-50 text-decoration-none text-footer-link">DevOps</a></li>
+            <li class="mb-2"><a href="#" class="text-white-50 text-decoration-none text-footer-link">Infrastructure</a></li>
+            <li class="mb-2"><a href="#" class="text-white-50 text-decoration-none text-footer-link">IT Security</a></li>
+            <li><a href="#" class="text-white-50 text-decoration-none text-footer-link">Agile</a></li>
+          </ul>
+        </div>
+
+        <div class="col-6 col-md-3">
+          <p class="footer-link-label">Legal</p>
+          <ul class="list-unstyled mb-0">
+            <li class="mb-2"><a href="#" class="text-white-50 text-decoration-none text-footer-link">Privacy Policy</a></li>
+            <li class="mb-2"><a href="#" class="text-white-50 text-decoration-none text-footer-link">Terms of Service</a></li>
+            <li><a href="#" class="text-white-50 text-decoration-none text-footer-link">Impressum</a></li>
+          </ul>
+        </div>
+
+        <div class="col-6 col-md-3">
+          <p class="footer-link-label">Contact</p>
+          <ul class="list-unstyled mb-3">
+            <li class="mb-2 d-flex align-items-center gap-2 text-footer-link text-footer-dim">
+              <i class="bi bi-envelope text-sabh-primary"></i> support@sabhriti.com
+            </li>
+            <li class="d-flex align-items-center gap-2 text-footer-link text-footer-dim">
+              <i class="bi bi-telephone text-sabh-primary"></i> +66 2399 1145
+            </li>
+          </ul>
+          <div class="d-flex gap-3 mt-3">
+            <a href="#" class="text-white-50 fs-5"><i class="bi bi-linkedin"></i></a>
+            <a href="#" class="text-white-50 fs-5"><i class="bi bi-github"></i></a>
+            <a href="#" class="text-white-50 fs-5"><i class="bi bi-twitter-x"></i></a>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </div>
+
+  <div class="py-4">
+    <div class="container-xl px-3 px-lg-4">
+      <div class="row align-items-center g-3">
+        <div class="col-md-4">
+          <a href="index.html" class="d-inline-flex align-items-center gap-2 text-decoration-none">
+            <img src="assets/images/logo.png" width="31" height="34" alt="Sabhriti" />
+            <span class="fw-bold text-white brand-name-foot">Sabhriti</span>
+          </a>
+        </div>
+        <div class="col-md-4 text-md-center">
+          <span class="text-footer-copy text-footer-faint">© 2024 Sabhriti. All rights reserved.</span>
+        </div>
+        <div class="col-md-4 text-md-end d-flex align-items-center justify-content-md-end gap-3">
+          <a href="#" class="text-white-50 text-decoration-none text-footer-copy">Privacy</a>
+          <span class="text-footer-sep">·</span>
+          <a href="#" class="text-white-50 text-decoration-none text-footer-copy">Data Policy</a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+</footer>
+
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+<script src="assets/js/main.js"></script>
+</body>
+</html>

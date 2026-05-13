@@ -1,0 +1,654 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="icon" type="image/x-icon" href="assets/images/favicon.ico" />
+  <link rel="icon" type="image/png" sizes="32x32" href="assets/images/favicon-32.png" />
+  <link rel="icon" type="image/png" sizes="16x16" href="assets/images/favicon-16.png" />
+  <link rel="apple-touch-icon" sizes="180x180" href="assets/images/apple-touch-icon.png" />
+  <meta name="description" content="Sabhriti helps businesses digitalize and automate workflows with Domain Driven Design, lean development, and cloud delivery." />
+  <title>Sabhriti — Digitalization &amp; Process Automation</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,300;0,400;0,500;0,600;0,700;1,300;1,400&family=Outfit:wght@400;600;700&display=swap" rel="stylesheet" />
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" />
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet" />
+
+  <link rel="stylesheet" href="assets/css/theme.css" />
+</head>
+
+<body>
+
+<!-- ══════════════════════════ NAVBAR ══════════════════════════ -->
+<nav id="mainNav" class="navbar navbar-expand-lg navbar-dark fixed-top dark-nav">
+  <div class="container-xl px-3 px-lg-4">
+
+    <a class="navbar-brand d-flex align-items-center gap-2" href="#">
+      <img src="assets/images/logo-white.png" width="37" height="40" alt="Sabhriti" />
+      <span class="fw-bold text-white brand-name">Sabhriti</span>
+    </a>
+
+    <button class="navbar-toggler border-0" type="button"
+            data-bs-toggle="collapse" data-bs-target="#navMenu"
+            aria-controls="navMenu" aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+
+    <div class="collapse navbar-collapse" id="navMenu">
+      <ul class="navbar-nav mx-auto gap-lg-2 pt-3 pt-lg-0">
+        <li class="nav-item">
+          <a class="nav-link active fw-medium px-3 ls-wide" href="#">Home</a>
+        </li>
+        <li class="nav-item dropdown">
+          <a class="nav-link dropdown-toggle fw-normal px-3 ls-wide" href="#"
+             data-bs-toggle="dropdown">Services</a>
+          <ul class="dropdown-menu dropdown-menu-dark border-0 shadow-lg dropdown-menu-200">
+            <li><a class="dropdown-item py-2" href="services-devops.html">Software Development</a></li>
+            <li><a class="dropdown-item py-2" href="#">DevOps</a></li>
+            <li><a class="dropdown-item py-2" href="#">IT Security</a></li>
+            <li><a class="dropdown-item py-2" href="#">Infrastructure</a></li>
+          </ul>
+        </li>
+        <li class="nav-item"><a class="nav-link fw-normal px-3 ls-wide" href="about.html">About Us</a></li>
+        <li class="nav-item"><a class="nav-link fw-normal px-3 ls-wide" href="impressum.html">Impressum</a></li>
+        <li class="nav-item"><a class="nav-link fw-normal px-3 ls-wide" href="blog.html">Blogs</a></li>
+      </ul>
+      <a href="contact.html" class="btn btn-accent rounded-2 px-4 py-2 mb-3 mb-lg-0">Contact Us</a>
+    </div>
+
+  </div>
+</nav>
+
+
+<main>
+
+<!-- ══════════════════════════ HERO ══════════════════════════ -->
+<section id="hero" class="min-vh-100 d-flex align-items-center position-relative overflow-hidden">
+  <div class="hero-overlay"></div>
+
+  <div class="container-xl px-3 px-lg-4 position-relative hero-content-pad">
+    <div class="row">
+      <div class="col-lg-7 col-xl-6">
+
+        <p class="eyebrow eyebrow-light mb-3">Process Automation Platform</p>
+
+        <h1 class="fw-bold text-white mb-4 lh-sm heading-xl ls-tighter">
+          Digitalize &amp; Automate<br>Your Business Workflows
+        </h1>
+
+        <p class="text-white mb-5 lh-lg text-hero-sub fw-light mw-prose-md opacity-85">
+          Transform manual processes into efficient, automated workflows.
+          Sabhriti combines Domain Driven Design, lean development, and cloud delivery
+          to move your business faster.
+        </p>
+
+        <div class="d-flex flex-wrap gap-3">
+          <a href="#" class="btn btn-accent btn-lg rounded-2 px-5 py-3">Let's Talk</a>
+          <a href="#features" class="btn btn-outline-light rounded-2 px-5 py-3 fw-normal text-xs ls-article text-uppercase">See How It Works</a>
+        </div>
+
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<!-- ══════════════════════════ PROVEN APPROACH ══════════════════════════ -->
+<section id="proven" class="section-pad">
+  <div class="container-xl px-3 px-lg-4">
+    <div class="row align-items-center g-4 g-lg-5">
+
+      <!-- Text -->
+      <div class="col-lg-6 order-2 order-lg-1">
+        <span class="eyebrow">Our Approach</span>
+        <h2 class="fw-bold mb-3 lh-sm heading-md ls-tight">
+          Digitalize Your Business with a Proven Method
+        </h2>
+        <p class="mb-4 lh-lg text-muted-soft">
+          We give every engagement a shared language, automated test coverage,
+          and a CI/CD pipeline from day one — so delivery stays fast and quality stays high.
+        </p>
+
+        <ul class="list-unstyled mb-5">
+          <li class="d-flex align-items-center gap-3 py-3 border-bottom">
+            <i class="bi bi-check-circle-fill flex-shrink-0 text-icon-md text-dark-firm"></i>
+            <span class="text-sm">
+              Align business needs with a unified language and efficient implementation
+            </span>
+          </li>
+          <li class="d-flex align-items-center gap-3 py-3 border-bottom">
+            <i class="bi bi-check-circle-fill flex-shrink-0 text-icon-md text-dark-firm"></i>
+            <span class="text-sm">
+              Deliver to scale on cloud infrastructure with proactive monitoring and clear SLAs
+            </span>
+          </li>
+          <li class="d-flex align-items-center gap-3 py-3 border-bottom">
+            <i class="bi bi-check-circle-fill flex-shrink-0 text-icon-md text-dark-firm"></i>
+            <span class="text-sm">
+              Continuous integration and automated testing so bugs stay out of production
+            </span>
+          </li>
+        </ul>
+
+        <a href="#" class="btn btn-accent rounded-2 px-5 py-3">Explore More</a>
+      </div>
+
+      <!-- Image + stat badges -->
+      <div class="col-lg-6 order-1 order-lg-2">
+        <div class="position-relative img-badge-wrap">
+          <img src="assets/images/team-approach.jpg"
+               class="img-fluid rounded-3 w-100 shadow hero-approach-img"
+               alt="Team collaborating on digitalisation" />
+
+          <!-- Uptime badge -->
+          <div class="stat-badge position-absolute bottom-0 start-0 bg-sabh-primary rounded-3 p-3 text-white text-center shadow-lg badge-uptime-offset">
+            <i class="bi bi-activity d-block mb-1 text-icon-lg"></i>
+            <div class="fw-bold lh-1 mb-1 text-badge-num-lg">99.9%</div>
+            <div class="text-xxs fw-medium opacity-90">Uptime SLA</div>
+          </div>
+
+          <!-- Speed badge -->
+          <div class="position-absolute top-0 end-0 bg-white rounded-3 shadow-lg p-3 overflow-hidden badge-speed-box">
+            <div class="position-absolute top-0 end-0 bg-sabh-accent badge-corner-accent"></div>
+            <div class="fw-bold lh-1 mb-1 text-badge-num-md text-near-black">75%</div>
+            <div class="text-xxs fw-medium text-muted-soft">Faster Delivery</div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+
+<!-- ══════════════════════════ HOW WE WORK ══════════════════════════ -->
+<section id="features" class="section-pad bg-light-subtle">
+  <div class="container-xl px-3 px-lg-4">
+
+    <div class="text-center mb-5">
+      <span class="eyebrow">End-to-End Delivery</span>
+      <h2 class="fw-bold mb-2 heading-md ls-tight">
+        Design. Build. Ship. Watch.
+      </h2>
+      <p class="mx-auto mw-prose-md text-muted-soft text-sm">
+        One team, one process — from first whiteboard session to live production monitoring.
+      </p>
+    </div>
+
+    <div class="row row-cols-1 row-cols-sm-2 row-cols-xl-4 g-4">
+
+      <div class="col">
+        <div class="card h-100 border-0 shadow-sm feature-card p-4">
+          <i class="bi bi-layers mb-3 text-feature-icon text-sabh-accent"></i>
+          <h5 class="fw-bold mb-2 fs-6">Design</h5>
+          <p class="mb-0 text-card-body text-muted-soft lh-body-lg">
+            Strategic Event Storming through Tactical Design.
+            Grounded in <a href="#" class="text-sabh-accent text-decoration-none fw-medium">Domain Driven Design</a> principles.
+          </p>
+        </div>
+      </div>
+
+      <div class="col">
+        <div class="card h-100 border-0 shadow-sm feature-card p-4">
+          <i class="bi bi-code-slash mb-3 text-feature-icon text-sabh-accent"></i>
+          <h5 class="fw-bold mb-2 fs-6">Development</h5>
+          <p class="mb-0 text-card-body text-muted-soft lh-body-lg">
+            <a href="#" class="text-sabh-accent text-decoration-none fw-medium">Lean software principles</a> keep
+            every line of code directly tied to a business requirement.
+          </p>
+        </div>
+      </div>
+
+      <div class="col">
+        <div class="card h-100 border-0 shadow-sm feature-card p-4">
+          <i class="bi bi-cloud-arrow-up mb-3 text-feature-icon text-sabh-accent"></i>
+          <h5 class="fw-bold mb-2 fs-6">Deliver</h5>
+          <p class="mb-0 text-card-body text-muted-soft lh-body-lg">
+            <a href="#" class="text-sabh-accent text-decoration-none fw-medium">Cloud-native infrastructure</a> means
+            solutions scale to demand and stay close to your customers.
+          </p>
+        </div>
+      </div>
+
+      <div class="col">
+        <div class="card h-100 border-0 shadow-sm feature-card p-4">
+          <i class="bi bi-graph-up-arrow mb-3 text-feature-icon text-sabh-accent"></i>
+          <h5 class="fw-bold mb-2 fs-6">Monitor</h5>
+          <p class="mb-0 text-card-body text-muted-soft lh-body-lg">
+            Real-time metrics, logs, and traces feed a
+            <a href="#" class="text-sabh-accent text-decoration-none fw-medium">data-driven approach</a> to SLA adherence.
+          </p>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+
+<!-- ══════════════════════════ SERVICES — DARK ══════════════════════════ -->
+<section id="services" class="section-pad bg-sabh-dark text-white">
+  <div class="container-xl px-0 px-lg-4">
+
+    <div class="row mb-5 px-3 px-lg-0">
+      <div class="col-lg-9">
+        <span class="eyebrow eyebrow-light">What We Offer</span>
+        <h2 class="fw-bold lh-sm heading-md ls-tight">
+          From Concept to Completion,<br class="d-none d-md-block"> Sabhriti Automates Your Workflow
+        </h2>
+      </div>
+    </div>
+
+    <div class="row g-0 align-items-stretch">
+
+      <!-- Service list -->
+      <div class="col-lg-4">
+        <div id="serviceList" class="d-flex flex-lg-column h-100">
+
+          <div class="svc-item active d-flex align-items-center justify-content-between px-3 px-lg-4 py-4"
+               data-target="svc-software" onclick="selectService(this)">
+            <div class="svc-inner d-flex align-items-center gap-3">
+              <i class="bi bi-pc-display svc-icon text-white opacity-75 text-icon-md"></i>
+              <span class="fw-medium svc-label text-svc-label">Software Development</span>
+            </div>
+            <i class="bi bi-arrow-right svc-arrow text-sabh-accent"></i>
+          </div>
+
+          <div class="svc-item d-flex align-items-center justify-content-between px-3 px-lg-4 py-4"
+               data-target="svc-devops" onclick="selectService(this)">
+            <div class="svc-inner d-flex align-items-center gap-3">
+              <i class="bi bi-diagram-3 svc-icon text-white opacity-75 text-icon-md"></i>
+              <span class="fw-medium svc-label text-svc-label">DevOps</span>
+            </div>
+            <i class="bi bi-arrow-right svc-arrow text-sabh-accent d-none"></i>
+          </div>
+
+          <div class="svc-item d-flex align-items-center justify-content-between px-3 px-lg-4 py-4"
+               data-target="svc-security" onclick="selectService(this)">
+            <div class="svc-inner d-flex align-items-center gap-3">
+              <i class="bi bi-shield-check svc-icon text-white opacity-75 text-icon-md"></i>
+              <span class="fw-medium svc-label text-svc-label">IT Security Service</span>
+            </div>
+            <i class="bi bi-arrow-right svc-arrow text-sabh-accent d-none"></i>
+          </div>
+
+          <div class="svc-item d-flex align-items-center justify-content-between px-3 px-lg-4 py-4"
+               data-target="svc-infra" onclick="selectService(this)">
+            <div class="svc-inner d-flex align-items-center gap-3">
+              <i class="bi bi-building svc-icon text-white opacity-75 text-icon-md"></i>
+              <span class="fw-medium svc-label text-svc-label">Infrastructure Management</span>
+            </div>
+            <i class="bi bi-arrow-right svc-arrow text-sabh-accent d-none"></i>
+          </div>
+
+          <div class="svc-item d-flex align-items-center justify-content-between px-3 px-lg-4 py-4"
+               data-target="svc-agile" onclick="selectService(this)">
+            <div class="svc-inner d-flex align-items-center gap-3">
+              <i class="bi bi-arrow-repeat svc-icon text-white opacity-75 text-icon-md"></i>
+              <span class="fw-medium svc-label text-svc-label">Agile Enablement</span>
+            </div>
+            <i class="bi bi-arrow-right svc-arrow text-sabh-accent d-none"></i>
+          </div>
+
+        </div>
+      </div>
+
+      <!-- Content panel -->
+      <div class="col-lg-8 svc-panel">
+        <div class="w-100">
+
+          <div id="svc-devops" class="svc-content d-none">
+            <div class="row g-4 align-items-center">
+              <div class="col-md-6">
+                <p class="eyebrow eyebrow-light mb-2">DevOps</p>
+                <h3 class="fw-bold text-white mb-3 lh-sm svc-panel-h3">
+                  <span class="text-sabh-accent">Streamlined</span> DevOps Solutions
+                </h3>
+                <p class="svc-body mb-4 text-svc-body">
+                  Automated pipelines, continuous integration, and zero-downtime deployments —
+                  so your team ships confidently and securely at any scale.
+                </p>
+                <a href="blog-detail.html" class="d-inline-flex align-items-center gap-2 fw-semibold text-sabh-accent
+                   text-decoration-none text-uppercase ls-wider text-svc-learn">
+                  Learn more <i class="bi bi-arrow-right"></i>
+                </a>
+              </div>
+              <div class="col-md-6 d-flex align-items-center justify-content-center">
+                <img src="assets/images/devops-illustration.svg" alt="DevOps"
+                     class="img-fluid img-mh-260" />
+              </div>
+            </div>
+          </div>
+
+          <div id="svc-infra" class="svc-content d-none">
+            <div class="row g-4 align-items-center">
+              <div class="col-md-6">
+                <p class="eyebrow eyebrow-light mb-2">Infrastructure</p>
+                <h3 class="fw-bold text-white mb-3 lh-sm svc-panel-h3">
+                  <span class="text-sabh-accent">Scalable</span> Cloud Infrastructure
+                </h3>
+                <p class="svc-body mb-4 text-svc-body">
+                  We architect and manage cloud and hybrid environments built for high availability,
+                  performance, and cost efficiency across your entire workload portfolio.
+                </p>
+                <a href="blog-detail.html" class="d-inline-flex align-items-center gap-2 fw-semibold text-sabh-accent
+                   text-decoration-none text-uppercase ls-wider text-svc-learn">
+                  Learn more <i class="bi bi-arrow-right"></i>
+                </a>
+              </div>
+              <div class="col-md-6">
+                <img src="assets/images/infra-illustration.svg"
+                     class="img-fluid rounded-3" alt="Infrastructure" />
+              </div>
+            </div>
+          </div>
+
+          <div id="svc-agile" class="svc-content d-none">
+            <div class="row g-4 align-items-center">
+              <div class="col-md-6">
+                <p class="eyebrow eyebrow-light mb-2">Agile</p>
+                <h3 class="fw-bold text-white mb-3 lh-sm svc-panel-h3">
+                  <span class="text-sabh-accent">Practical</span> Agile Enablement
+                </h3>
+                <p class="svc-body mb-4 text-svc-body">
+                  Coaching and tooling that actually sticks — improving sprint velocity,
+                  cross-team collaboration, and continuous improvement without ceremony overload.
+                </p>
+                <a href="blog-detail.html" class="d-inline-flex align-items-center gap-2 fw-semibold text-sabh-accent
+                   text-decoration-none text-uppercase ls-wider text-svc-learn">
+                  Learn more <i class="bi bi-arrow-right"></i>
+                </a>
+              </div>
+              <div class="col-md-6 d-flex align-items-center justify-content-center">
+                <img src="assets/images/software-dev-illustration.svg" alt="Agile Enablement"
+                     class="img-fluid img-mh-240" />
+              </div>
+            </div>
+          </div>
+
+          <div id="svc-software" class="svc-content">
+            <div class="row g-4 align-items-center">
+              <div class="col-md-6">
+                <p class="eyebrow eyebrow-light mb-2">Development</p>
+                <h3 class="fw-bold text-white mb-3 lh-sm svc-panel-h3">
+                  <span class="text-sabh-accent">Custom</span> Software Development
+                </h3>
+                <p class="svc-body mb-4 text-svc-body">
+                  DDD, TDD, and CI/CD from the first sprint. Software that maps to your
+                  domain, survives production traffic, and is easy to change later.
+                </p>
+                <a href="services-devops.html" class="d-inline-flex align-items-center gap-2 fw-semibold text-sabh-accent
+                   text-decoration-none text-uppercase ls-wider text-svc-learn">
+                  Learn more <i class="bi bi-arrow-right"></i>
+                </a>
+              </div>
+              <div class="col-md-6 d-flex align-items-center justify-content-center">
+                <img src="assets/images/clip-path-group.svg" alt="Software Development"
+                     class="img-fluid img-mh-300" />
+              </div>
+            </div>
+          </div>
+
+          <div id="svc-security" class="svc-content d-none">
+            <div class="row g-4 align-items-center">
+              <div class="col-md-6">
+                <p class="eyebrow eyebrow-light mb-2">Security</p>
+                <h3 class="fw-bold text-white mb-3 lh-sm svc-panel-h3">
+                  <span class="text-sabh-accent">Proactive</span> IT Security
+                </h3>
+                <p class="svc-body mb-4 text-svc-body">
+                  Vulnerability assessments, penetration testing, and 24/7 monitoring built into
+                  your pipeline — not bolted on after the fact.
+                </p>
+                <a href="blog-detail.html" class="d-inline-flex align-items-center gap-2 fw-semibold text-sabh-accent
+                   text-decoration-none text-uppercase ls-wider text-svc-learn">
+                  Learn more <i class="bi bi-arrow-right"></i>
+                </a>
+              </div>
+              <div class="col-md-6 d-flex align-items-center justify-content-center">
+                <img src="assets/images/security-illustration.svg" alt="IT Security"
+                     class="img-fluid img-mh-260" />
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+
+<!-- ══════════════════════════ BLOG ══════════════════════════ -->
+<section id="blog" class="section-pad">
+  <div class="container-xl px-3 px-lg-4">
+
+    <div class="row align-items-end justify-content-between mb-5 g-3">
+      <div class="col-lg-7">
+        <span class="eyebrow">Insights</span>
+        <h2 class="fw-bold mb-0 heading-md ls-tight">
+          Boost Your Strategy with Expert Insights
+        </h2>
+      </div>
+      <div class="col-auto">
+        <a href="blog.html" class="d-inline-flex align-items-center gap-2 fw-semibold text-sabh-accent
+           text-decoration-none text-uppercase ls-wider text-svc-learn">
+          All articles <i class="bi bi-arrow-right"></i>
+        </a>
+      </div>
+    </div>
+
+    <div class="row g-4">
+
+      <div class="col-md-6 col-lg-6">
+        <div class="card h-100 border-0 shadow-sm blog-card overflow-hidden rounded-3">
+          <div class="blog-card-img-wrap">
+            <img src="assets/images/blog-user-centric.png"
+                 class="w-100 h-100 blog-card-img"
+                 alt="User-Centric Design" />
+          </div>
+          <div class="card-body p-4 d-flex flex-column">
+            <div class="d-flex align-items-center gap-2 mb-2">
+              <span class="blog-tag">Design</span>
+              <span class="text-muted text-blog-dot">·</span>
+              <span class="text-muted text-blog-dot">Apr 21, 2024</span>
+            </div>
+            <h5 class="fw-bold mb-2 fs-6 ls-tight lh-sm blog-card-title">
+              Designing User-Centric Products
+            </h5>
+            <p class="mb-0 mt-auto text-card-body text-muted-soft lh-body-lg">
+              How empathy and usability testing elevate your design process — and create products
+              that actually resonate with the people using them.
+            </p>
+            <a href="blog-detail.html" class="d-inline-flex align-items-center gap-2 fw-semibold text-sabh-accent
+               text-decoration-none mt-4 text-uppercase ls-article blog-read-more">
+              Read article <i class="bi bi-arrow-right"></i>
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-md-6 col-lg-6">
+        <div class="card h-100 border-0 shadow-sm blog-card overflow-hidden rounded-3">
+          <div class="blog-card-img-wrap">
+            <img src="assets/images/blog-data-viz.png"
+                 class="w-100 h-100 blog-card-img"
+                 alt="Data Visualization" />
+          </div>
+          <div class="card-body p-4 d-flex flex-column">
+            <div class="d-flex align-items-center gap-2 mb-2">
+              <span class="blog-tag">Data</span>
+              <span class="text-muted text-blog-dot">·</span>
+              <span class="text-muted text-blog-dot">Apr 22, 2024</span>
+            </div>
+            <h5 class="fw-bold mb-2 fs-6 blog-card-title">
+              Mastering Data Visualization
+            </h5>
+            <p class="mb-0 mt-auto text-card-body text-muted-soft lh-body-lg">
+              Choosing the right charts, colors, and storytelling techniques to make complex
+              data instantly clear to any audience.
+            </p>
+            <a href="blog-detail.html" class="d-inline-flex align-items-center gap-2 fw-semibold text-sabh-accent
+               text-decoration-none mt-4 text-uppercase ls-article blog-read-more">
+              Read article <i class="bi bi-arrow-right"></i>
+            </a>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+
+</main>
+
+
+<!-- ══════════════════════════ FOOTER ══════════════════════════ -->
+<footer class="bg-sabh-dark text-white">
+
+  <!-- Newsletter -->
+  <div class="border-bottom py-5 footer-border">
+    <div class="container-xl px-3 px-lg-4">
+      <div class="row align-items-center g-4">
+        <div class="col-lg-5">
+          <h3 class="fw-bold mb-1 text-newsletter-heading">Stay in the loop</h3>
+          <p class="mb-0 text-footer-dim text-newsletter">
+            Practical insights on automation, DevOps, and software delivery — no fluff.
+          </p>
+        </div>
+        <div class="col-lg-7">
+          <div class="d-flex flex-wrap gap-3">
+            <input type="email" class="form-control input-newsletter input-newsletter-reset rounded-2 flex-grow-1 mw-newsletter"
+                   placeholder="your@email.com" />
+            <button class="btn btn-accent rounded-2 px-4 py-2">Subscribe</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Links -->
+  <div class="border-bottom py-5 footer-border">
+    <div class="container-xl px-3 px-lg-4">
+      <div class="row g-4">
+
+        <div class="col-6 col-md-3">
+          <p class="footer-link-label">Navigation</p>
+          <ul class="list-unstyled mb-0">
+            <li class="mb-2"><a href="#" class="text-white-50 text-decoration-none text-footer-link">Home</a></li>
+            <li class="mb-2"><a href="#" class="text-white-50 text-decoration-none text-footer-link">Services</a></li>
+            <li class="mb-2"><a href="impressum.html" class="text-white-50 text-decoration-none text-footer-link">Impressum</a></li>
+            <li class="mb-2"><a href="about.html" class="text-white-50 text-decoration-none text-footer-link">About Us</a></li>
+            <li><a href="#" class="text-white-50 text-decoration-none text-footer-link">Blogs</a></li>
+          </ul>
+        </div>
+
+        <div class="col-6 col-md-3">
+          <p class="footer-link-label">Services</p>
+          <ul class="list-unstyled mb-0">
+            <li class="mb-2"><a href="services-devops.html" class="text-white-50 text-decoration-none text-footer-link">Software Development</a></li>
+            <li class="mb-2"><a href="#" class="text-white-50 text-decoration-none text-footer-link">DevOps</a></li>
+            <li class="mb-2"><a href="#" class="text-white-50 text-decoration-none text-footer-link">Infrastructure</a></li>
+            <li class="mb-2"><a href="#" class="text-white-50 text-decoration-none text-footer-link">IT Security</a></li>
+            <li><a href="#" class="text-white-50 text-decoration-none text-footer-link">Agile</a></li>
+          </ul>
+        </div>
+
+        <div class="col-6 col-md-3">
+          <p class="footer-link-label">Legal</p>
+          <ul class="list-unstyled mb-0">
+            <li class="mb-2"><a href="#" class="text-white-50 text-decoration-none text-footer-link">Privacy Policy</a></li>
+            <li class="mb-2"><a href="#" class="text-white-50 text-decoration-none text-footer-link">Terms of Service</a></li>
+            <li><a href="impressum.html" class="text-white-50 text-decoration-none text-footer-link">Impressum</a></li>
+          </ul>
+        </div>
+
+        <div class="col-6 col-md-3">
+          <p class="footer-link-label">Contact</p>
+          <ul class="list-unstyled mb-3">
+            <li class="mb-2 d-flex align-items-center gap-2 text-footer-link text-footer-dim">
+              <i class="bi bi-envelope text-sabh-primary"></i> support@sabhriti.com
+            </li>
+            <li class="d-flex align-items-center gap-2 text-footer-link text-footer-dim">
+              <i class="bi bi-telephone text-sabh-primary"></i> +66 2399 1145
+            </li>
+          </ul>
+          <div class="d-flex gap-3 mt-3">
+            <a href="#" class="text-white-50 fs-5"><i class="bi bi-linkedin"></i></a>
+            <a href="#" class="text-white-50 fs-5"><i class="bi bi-github"></i></a>
+            <a href="#" class="text-white-50 fs-5"><i class="bi bi-twitter-x"></i></a>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </div>
+
+  <!-- Bottom bar -->
+  <div class="py-4">
+    <div class="container-xl px-3 px-lg-4">
+      <div class="row align-items-center g-3">
+
+        <div class="col-md-4">
+          <a href="#" class="d-inline-flex align-items-center gap-2 text-decoration-none">
+            <img src="assets/images/logo-white.png" width="31" height="34" alt="Sabhriti" />
+            <span class="fw-bold text-white brand-name-foot">Sabhriti</span>
+          </a>
+        </div>
+
+        <div class="col-md-4 text-md-center">
+          <span class="text-footer-copy text-footer-faint">© 2024 Sabhriti. All rights reserved.</span>
+        </div>
+
+        <div class="col-md-4 text-md-end d-flex align-items-center justify-content-md-end gap-3">
+          <a href="#" class="text-white-50 text-decoration-none text-footer-copy">Privacy</a>
+          <span class="text-footer-sep">·</span>
+          <a href="#" class="text-white-50 text-decoration-none text-footer-copy">Data Policy</a>
+        </div>
+
+      </div>
+    </div>
+  </div>
+
+</footer>
+
+
+<script>
+  // Service tabs
+  function selectService(el) {
+    document.querySelectorAll('.svc-item').forEach(i => {
+      i.classList.remove('active');
+      const a = i.querySelector('.svc-arrow');
+      if (a) a.style.display = 'none';
+    });
+    el.classList.add('active');
+    const arrow = el.querySelector('.svc-arrow');
+    if (arrow) arrow.style.removeProperty('display');
+    document.querySelectorAll('.svc-content').forEach(c => c.classList.add('d-none'));
+    document.getElementById(el.dataset.target).classList.remove('d-none');
+    if (window.innerWidth < 992) {
+      const list = document.getElementById('serviceList');
+      if (list) {
+        const scrollTarget = el.offsetLeft - (list.offsetWidth / 2) + (el.offsetWidth / 2);
+        list.scrollTo({ left: scrollTarget, behavior: 'smooth' });
+      }
+    }
+  }
+
+  // Smooth scroll for anchor links
+  document.querySelectorAll('a[href^="#"]').forEach(a => {
+    a.addEventListener('click', e => {
+      const target = document.querySelector(a.getAttribute('href'));
+      if (target) { e.preventDefault(); target.scrollIntoView({ behavior: 'smooth' }); }
+    });
+  });
+</script>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+<script src="assets/js/main.js"></script>
+
+</body>
+</html>
